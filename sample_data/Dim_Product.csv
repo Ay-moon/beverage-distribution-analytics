@@ -1,0 +1,121 @@
+﻿SK_Product;SKU_Code;Product_Name;Brand;Category;SubCategory;PackType;Volume_L;Alcohol_Pct;Is_Alcohol_Free;Is_Premium;Launch_Date;Discontinue_Date;Standard_Price;Standard_Cost;Active_Flag
+1000;AFF-200;Affligem Tripel Canette 33cl;Affligem;Biere;Biere;Canette 33cl;0.33;6.0;0;1;2019-01-01;;2.02;0.74;1
+1001;AMS-201;Amstel Premium Canette 33cl;Amstel;Biere;Biere;Canette 33cl;0.33;5.7;0;0;2019-01-01;;1.34;0.45;1
+1002;SOL-002;Sol 0.0 Bouteille verre 33cl;Sol;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.46;0.51;1
+1003;DES-103;Desperados Rosé Bouteille verre 50cl;Desperados;Biere;Biere;Bouteille verre 50cl;0.5;5.2;0;1;2019-01-01;;2.29;0.77;1
+1004;HEI-004;Heineken Silver Bouteille verre 33cl;Heineken;Biere;Biere;Bouteille verre 33cl;0.33;5.6;0;0;2019-01-01;;1.7;0.59;1
+1005;TIG-205;Tigre Bock Blonde Canette 33cl;Tigre Bock;Biere;Biere;Canette 33cl;0.33;7.3;0;0;2019-01-01;;0.93;0.37;1
+1006;AFF-106;Affligem Brune Bouteille verre 50cl;Affligem;Biere;Biere;Bouteille verre 50cl;0.5;6.1;0;1;2019-01-01;;2.79;0.91;1
+1007;AFF-007;Affligem Brune Bouteille verre 33cl;Affligem;Biere;Biere;Bouteille verre 33cl;0.33;6.9;0;1;2019-01-01;;2.55;0.82;1
+1008;HEI-008;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.79;0.59;1
+1009;AMS-209;Amstel 0.0 Canette 33cl;Amstel;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.31;0.43;1
+1010;AMS-010;Amstel 0.0 Bouteille verre 33cl;Amstel;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.46;0.46;1
+1011;SOL-511;Sol 0.0 Fut 20L;Sol;Biere;Sans alcool;Fut 20L;20.0;0.0;1;0;2019-01-01;;69.96;22.7;1
+1012;DES-212;Desperados Rosé Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;4.9;0;1;2019-01-01;;1.64;0.66;1
+1013;MOR-113;Mort Subite Gueuze Bouteille verre 50cl;Mort Subite;Biere;Biere;Bouteille verre 50cl;0.5;6.3;0;1;2019-01-01;;2.84;0.95;1
+1014;AMS-214;Amstel Radler Canette 33cl;Amstel;Biere;Biere;Canette 33cl;0.33;5.3;0;0;2019-01-01;;1.32;0.49;1
+1015;HEI-015;Heineken Lager Bouteille verre 33cl;Heineken;Biere;Biere;Bouteille verre 33cl;0.33;6.3;0;0;2019-01-01;;1.77;0.56;1
+1016;DES-616;Desperados Original Fut 50L;Desperados;Biere;Biere;Fut 50L;50.0;5.9;0;1;2019-01-01;;205.03;69.63;1
+1017;HEI-217;Heineken Original Canette 33cl;Heineken;Biere;Biere;Canette 33cl;0.33;6.9;0;0;2019-01-01;;1.61;0.59;1
+1018;MOR-318;Mort Subite Framboise Canette 50cl;Mort Subite;Biere;Biere;Canette 50cl;0.5;4.9;0;1;2019-01-01;;2.52;0.93;1
+1019;DES-019;Desperados Rosé Bouteille verre 33cl;Desperados;Biere;Biere;Bouteille verre 33cl;0.33;6.5;0;1;2019-01-01;;1.81;0.61;1
+1020;AFF-220;Affligem Brune Canette 33cl;Affligem;Biere;Biere;Canette 33cl;0.33;5.5;0;1;2019-01-01;;2.3;0.76;1
+1021;AMS-221;Amstel Radler Canette 33cl;Amstel;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.35;0.48;1
+1022;TIG-522;Tigre Bock Forte Fut 20L;Tigre Bock;Biere;Biere;Fut 20L;20.0;5.0;0;0;2019-01-01;;42.51;18.29;1
+1023;SOL-223;Sol Original Canette 33cl;Sol;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.31;0.55;1
+1024;AFF-224;Affligem Tripel Canette 33cl;Affligem;Biere;Biere;Canette 33cl;0.33;6.2;0;1;2019-01-01;;2.13;0.77;1
+1025;HEI-125;Heineken Silver Bouteille verre 50cl;Heineken;Biere;Biere;Bouteille verre 50cl;0.5;5.9;0;0;2019-01-01;;2.23;0.76;1
+1026;AMS-126;Amstel Blonde Bouteille verre 50cl;Amstel;Biere;Sans alcool;Bouteille verre 50cl;0.5;0.0;1;0;2019-01-01;;1.76;0.61;1
+1027;HEI-227;Heineken Silver Canette 33cl;Heineken;Biere;Biere;Canette 33cl;0.33;7.1;0;0;2019-01-01;;1.74;0.52;1
+1028;HEI-128;Heineken Lager Bouteille verre 50cl;Heineken;Biere;Biere;Bouteille verre 50cl;0.5;6.6;0;0;2019-01-01;;1.89;0.73;1
+1029;DES-029;Desperados Rosé Bouteille verre 33cl;Desperados;Biere;Biere;Bouteille verre 33cl;0.33;7.0;0;1;2019-01-01;;1.76;0.66;1
+1030;AFF-430;Affligem Tripel Pack 6x33cl;Affligem;Biere;Biere;Pack 6x33cl;1.98;5.4;0;1;2019-01-01;;13.33;4.46;1
+1031;TIG-431;Tigre Bock Blonde Pack 6x33cl;Tigre Bock;Biere;Biere;Pack 6x33cl;1.98;4.8;0;0;2019-01-01;;5.98;2.54;1
+1032;AMS-032;Amstel Radler Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;7.0;0;0;2019-01-01;;1.46;0.47;1
+1033;AMS-233;Amstel Premium Canette 33cl;Amstel;Biere;Biere;Canette 33cl;0.33;6.5;0;0;2019-01-01;;1.15;0.5;1
+1034;AMS-034;Amstel Blonde Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;4.6;0;0;2019-01-01;;1.25;0.53;1
+1035;HEI-335;Heineken 0.0 Canette 50cl;Heineken;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;1.85;0.64;1
+1036;HEI-136;Heineken Lager Bouteille verre 50cl;Heineken;Biere;Biere;Bouteille verre 50cl;0.5;6.5;0;0;2019-01-01;;1.93;0.78;1
+1037;AMS-237;Amstel Premium Canette 33cl;Amstel;Biere;Biere;Canette 33cl;0.33;4.7;0;0;2019-01-01;;1.13;0.41;1
+1038;HEI-338;Heineken Lager Canette 50cl;Heineken;Biere;Biere;Canette 50cl;0.5;7.0;0;0;2019-01-01;;2.06;0.65;1
+1039;DES-339;Desperados Rosé Canette 50cl;Desperados;Biere;Biere;Canette 50cl;0.5;7.3;0;1;2019-01-01;;1.99;0.79;1
+1040;AMS-040;Amstel Blonde Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;4.6;0;0;2019-01-01;;1.41;0.53;1
+1041;MOR-541;Mort Subite Gueuze Fut 20L;Mort Subite;Biere;Biere;Fut 20L;20.0;6.0;0;1;2019-01-01;;92.91;31.63;1
+1042;DES-142;Desperados Rosé Bouteille verre 50cl;Desperados;Biere;Biere;Bouteille verre 50cl;0.5;5.0;0;1;2019-01-01;;2.36;0.83;1
+1043;HEI-043;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.82;0.57;1
+1044;MOR-244;Mort Subite Kriek Canette 33cl;Mort Subite;Biere;Biere;Canette 33cl;0.33;6.3;0;1;2019-01-01;;2.11;0.77;1
+1045;MOR-145;Mort Subite Kriek Bouteille verre 50cl;Mort Subite;Biere;Biere;Bouteille verre 50cl;0.5;4.6;0;1;2019-01-01;;2.37;0.92;1
+1046;AMS-446;Amstel Blonde Pack 6x33cl;Amstel;Biere;Biere;Pack 6x33cl;1.98;4.8;0;0;2019-01-01;;8.0;2.6;1
+1047;HEI-347;Heineken Lager Canette 50cl;Heineken;Biere;Biere;Canette 50cl;0.5;5.9;0;0;2019-01-01;;1.82;0.75;1
+1048;DES-148;Desperados Rosé Bouteille verre 50cl;Desperados;Biere;Biere;Bouteille verre 50cl;0.5;4.9;0;1;2019-01-01;;2.36;0.79;1
+1049;HEI-649;Heineken Lager Fut 50L;Heineken;Biere;Biere;Fut 50L;50.0;6.2;0;0;2019-01-01;;196.49;60.84;1
+1050;HEI-150;Heineken 0.0 Bouteille verre 50cl;Heineken;Biere;Sans alcool;Bouteille verre 50cl;0.5;0.0;1;0;2019-01-01;;2.11;0.78;1
+1051;HEI-251;Heineken 0.0 Canette 33cl;Heineken;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.49;0.56;1
+1052;AFF-152;Affligem Brune Bouteille verre 50cl;Affligem;Biere;Biere;Bouteille verre 50cl;0.5;4.9;0;1;2019-01-01;;2.79;0.87;1
+1053;DES-553;Desperados Rosé Fut 20L;Desperados;Biere;Biere;Fut 20L;20.0;5.8;0;1;2019-01-01;;83.52;28.48;1
+1054;DES-054;Desperados Verde Bouteille verre 33cl;Desperados;Biere;Biere;Bouteille verre 33cl;0.33;5.7;0;1;2019-01-01;;2.01;0.65;1
+1055;AFF-055;Affligem Tripel Bouteille verre 33cl;Affligem;Biere;Biere;Bouteille verre 33cl;0.33;5.5;0;1;2019-01-01;;2.25;0.81;1
+1056;AMS-156;Amstel Premium Bouteille verre 50cl;Amstel;Biere;Biere;Bouteille verre 50cl;0.5;5.2;0;0;2019-01-01;;1.57;0.58;1
+1057;DES-657;Desperados Original Fut 50L;Desperados;Biere;Biere;Fut 50L;50.0;6.6;0;1;2019-01-01;;205.33;69.54;1
+1058;HEI-458;Heineken 0.0 Pack 6x33cl;Heineken;Biere;Sans alcool;Pack 6x33cl;1.98;0.0;1;0;2019-01-01;;10.14;3.33;1
+1059;HEI-359;Heineken 0.0 Canette 50cl;Heineken;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;2.06;0.69;1
+1060;DES-460;Desperados Original Pack 6x33cl;Desperados;Biere;Biere;Pack 6x33cl;1.98;6.0;0;1;2019-01-01;;11.32;3.64;1
+1061;AMS-461;Amstel Radler Pack 6x33cl;Amstel;Biere;Biere;Pack 6x33cl;1.98;7.3;0;0;2019-01-01;;8.04;3.0;1
+1062;DES-262;Desperados Verde Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;5.4;0;1;2019-01-01;;1.8;0.64;1
+1063;AFF-163;Affligem Tripel Bouteille verre 50cl;Affligem;Biere;Biere;Bouteille verre 50cl;0.5;4.8;0;1;2019-01-01;;2.99;0.94;1
+1064;DES-364;Desperados Original Canette 50cl;Desperados;Biere;Biere;Canette 50cl;0.5;5.3;0;1;2019-01-01;;2.33;0.68;1
+1065;DES-265;Desperados Original Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;5.4;0;1;2019-01-01;;1.73;0.57;1
+1066;DES-166;Desperados Original Bouteille verre 50cl;Desperados;Biere;Biere;Bouteille verre 50cl;0.5;7.1;0;1;2019-01-01;;2.08;0.83;1
+1067;HEI-067;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.7;0.57;1
+1068;HEI-368;Heineken Original Canette 50cl;Heineken;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;1.8;0.67;1
+1069;AMS-169;Amstel 0.0 Bouteille verre 50cl;Amstel;Biere;Sans alcool;Bouteille verre 50cl;0.5;0.0;1;0;2019-01-01;;1.75;0.64;1
+1070;HEI-570;Heineken Silver Fut 20L;Heineken;Biere;Biere;Fut 20L;20.0;6.6;0;0;2019-01-01;;74.95;28.39;1
+1071;AMS-171;Amstel Premium Bouteille verre 50cl;Amstel;Biere;Biere;Bouteille verre 50cl;0.5;4.5;0;0;2019-01-01;;1.56;0.6;1
+1072;SOL-072;Sol 0.0 Bouteille verre 33cl;Sol;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.54;0.52;1
+1073;HEI-473;Heineken Original Pack 6x33cl;Heineken;Biere;Biere;Pack 6x33cl;1.98;7.5;0;0;2019-01-01;;9.18;3.69;1
+1074;HEI-074;Heineken Lager Bouteille verre 33cl;Heineken;Biere;Biere;Bouteille verre 33cl;0.33;4.9;0;0;2019-01-01;;1.86;0.67;1
+1075;HEI-075;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.72;0.6;1
+1076;HEI-276;Heineken Silver Canette 33cl;Heineken;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.68;0.55;1
+1077;DES-477;Desperados Original Pack 6x33cl;Desperados;Biere;Biere;Pack 6x33cl;1.98;5.0;0;1;2019-01-01;;10.97;3.48;1
+1078;DES-078;Desperados Original Bouteille verre 33cl;Desperados;Biere;Biere;Bouteille verre 33cl;0.33;5.4;0;1;2019-01-01;;1.78;0.63;1
+1079;AFF-179;Affligem Brune Bouteille verre 50cl;Affligem;Biere;Biere;Bouteille verre 50cl;0.5;6.0;0;1;2019-01-01;;2.79;0.96;1
+1080;DES-380;Desperados Original Canette 50cl;Desperados;Biere;Biere;Canette 50cl;0.5;6.4;0;1;2019-01-01;;2.07;0.79;1
+1081;AMS-681;Amstel Blonde Fut 50L;Amstel;Biere;Biere;Fut 50L;50.0;6.8;0;0;2019-01-01;;145.0;52.78;1
+1082;MOR-282;Mort Subite Framboise Canette 33cl;Mort Subite;Biere;Biere;Canette 33cl;0.33;5.5;0;1;2019-01-01;;1.97;0.71;1
+1083;HEI-083;Heineken Original Bouteille verre 33cl;Heineken;Biere;Biere;Bouteille verre 33cl;0.33;6.8;0;0;2019-01-01;;1.86;0.61;1
+1084;HEI-084;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.74;0.66;1
+1085;HEI-185;Heineken Lager Bouteille verre 50cl;Heineken;Biere;Biere;Bouteille verre 50cl;0.5;5.5;0;0;2019-01-01;;2.09;0.77;1
+1086;AFF-086;Affligem Tripel Bouteille verre 33cl;Affligem;Biere;Biere;Bouteille verre 33cl;0.33;5.7;0;1;2019-01-01;;2.39;0.74;1
+1087;AMS-387;Amstel Radler Canette 50cl;Amstel;Biere;Biere;Canette 50cl;0.5;5.0;0;0;2019-01-01;;1.65;0.57;1
+1088;HEI-088;Heineken Original Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.64;0.55;1
+1089;AMS-289;Amstel Radler Canette 33cl;Amstel;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.35;0.45;1
+1090;HEI-390;Heineken Silver Canette 50cl;Heineken;Biere;Biere;Canette 50cl;0.5;5.3;0;0;2019-01-01;;1.99;0.62;1
+1091;DES-291;Desperados Original Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;7.4;0;1;2019-01-01;;1.87;0.62;1
+1092;AMS-092;Amstel Premium Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;7.2;0;0;2019-01-01;;1.35;0.52;1
+1093;AMS-393;Amstel 0.0 Canette 50cl;Amstel;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;1.59;0.6;1
+1094;HEI-394;Heineken 0.0 Canette 50cl;Heineken;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;2.09;0.63;1
+1095;DES-395;Desperados Verde Canette 50cl;Desperados;Biere;Biere;Canette 50cl;0.5;6.2;0;1;2019-01-01;;2.29;0.73;1
+1096;AMS-096;Amstel Premium Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;5.4;0;0;2019-01-01;;1.49;0.54;1
+1097;HEI-097;Heineken 0.0 Bouteille verre 33cl;Heineken;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.82;0.64;1
+1098;HEI-598;Heineken 0.0 Fut 20L;Heineken;Biere;Sans alcool;Fut 20L;20.0;0.0;1;0;2019-01-01;;72.04;24.85;1
+1099;TIG-199;Tigre Bock Blonde Bouteille verre 50cl;Tigre Bock;Biere;Biere;Bouteille verre 50cl;0.5;7.5;0;0;2019-01-01;;1.21;0.5;1
+1100;SOL-1100;Sol 0.0 Bouteille verre 50cl;Sol;Biere;Sans alcool;Bouteille verre 50cl;0.5;0.0;1;0;2019-01-01;;1.97;0.64;1
+1101;DES-2101;Desperados Rosé Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;6.2;0;1;2019-01-01;;1.9;0.56;1
+1102;HEI-2102;Heineken 0.0 Canette 33cl;Heineken;Biere;Sans alcool;Canette 33cl;0.33;0.0;1;0;2019-01-01;;1.73;0.6;1
+1103;TIG-6103;Tigre Bock Forte Fut 50L;Tigre Bock;Biere;Biere;Fut 50L;50.0;4.6;0;0;2019-01-01;;91.83;42.88;1
+1104;AFF-1104;Affligem Tripel Bouteille verre 50cl;Affligem;Biere;Biere;Bouteille verre 50cl;0.5;6.8;0;1;2019-01-01;;2.9;0.98;1
+1105;AFF-5105;Affligem Blonde Fut 20L;Affligem;Biere;Biere;Fut 20L;20.0;6.9;0;1;2019-01-01;;114.18;37.43;1
+1106;AMS-0106;Amstel Radler Bouteille verre 33cl;Amstel;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.29;0.51;1
+1107;HEI-2107;Heineken Original Canette 33cl;Heineken;Biere;Biere;Canette 33cl;0.33;6.0;0;0;2019-01-01;;1.71;0.51;1
+1108;HEI-2108;Heineken Silver Canette 33cl;Heineken;Biere;Biere;Canette 33cl;0.33;7.2;0;0;2019-01-01;;1.45;0.55;1
+1109;SOL-0109;Sol 0.0 Bouteille verre 33cl;Sol;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.58;0.52;1
+1110;AMS-0110;Amstel Radler Bouteille verre 33cl;Amstel;Biere;Biere;Bouteille verre 33cl;0.33;5.4;0;0;2019-01-01;;1.32;0.53;1
+1111;HEI-1111;Heineken Lager Bouteille verre 50cl;Heineken;Biere;Biere;Bouteille verre 50cl;0.5;5.3;0;0;2019-01-01;;2.09;0.71;1
+1112;HEI-6112;Heineken 0.0 Fut 50L;Heineken;Biere;Sans alcool;Fut 50L;50.0;0.0;1;0;2019-01-01;;169.13;58.1;1
+1113;DES-2113;Desperados Verde Canette 33cl;Desperados;Biere;Biere;Canette 33cl;0.33;6.9;0;1;2019-01-01;;1.74;0.63;1
+1114;HEI-5114;Heineken 0.0 Fut 20L;Heineken;Biere;Sans alcool;Fut 20L;20.0;0.0;1;0;2019-01-01;;74.73;26.86;1
+1115;SOL-3115;Sol 0.0 Canette 50cl;Sol;Biere;Sans alcool;Canette 50cl;0.5;0.0;1;0;2019-01-01;;1.59;0.63;1
+1116;AFF-2116;Affligem Blonde Canette 33cl;Affligem;Biere;Biere;Canette 33cl;0.33;5.7;0;1;2019-01-01;;2.27;0.75;1
+1117;AFF-3117;Affligem Brune Canette 50cl;Affligem;Biere;Biere;Canette 50cl;0.5;4.9;0;1;2019-01-01;;2.88;0.89;1
+1118;AMS-0118;Amstel Blonde Bouteille verre 33cl;Amstel;Biere;Sans alcool;Bouteille verre 33cl;0.33;0.0;1;0;2019-01-01;;1.24;0.46;1
+1119;DES-0119;Desperados Rosé Bouteille verre 33cl;Desperados;Biere;Biere;Bouteille verre 33cl;0.33;6.4;0;1;2019-01-01;;1.77;0.66;1

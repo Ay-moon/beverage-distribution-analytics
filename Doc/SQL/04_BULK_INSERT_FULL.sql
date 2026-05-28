@@ -1,0 +1,175 @@
+-- ================================================================
+-- HeinekenDW  -  Chargement COMPLET (données de production)
+-- Source : data_csv/   séparateur ; encodage UTF-8
+-- CORRIGE l'ancien script 03_BULK_INSERT_ALL.sql :
+--   - Chemin mis à jour : d:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\
+--   - Fact_Sales   : 30 fichiers (0000–0029) au lieu de 18
+--   - Fact_Delivery:  8 fichiers (0000–0007) au lieu de 5
+--   - Fact_Production: 3 fichiers (0000–0002) au lieu de 2
+-- ================================================================
+
+USE HeinekenDW;
+GO
+SET NOCOUNT ON;
+SET LANGUAGE us_english;
+GO
+
+-- ================================================================
+-- DIMENSIONS CSV
+-- ================================================================
+PRINT 'Chargement Dim_Product...';
+
+CREATE TABLE #Stg_Product (
+    SK_Product       NVARCHAR(10), SKU_Code         NVARCHAR(20),
+    Product_Name     NVARCHAR(200), Brand            NVARCHAR(100),
+    Category         NVARCHAR(100), SubCategory      NVARCHAR(100),
+    PackType         NVARCHAR(100), Volume_L         NVARCHAR(20),
+    Alcohol_Pct      NVARCHAR(10),  Is_Alcohol_Free  NVARCHAR(1),
+    Is_Premium       NVARCHAR(1),   Launch_Date      NVARCHAR(10),
+    Discontinue_Date NVARCHAR(10),  Standard_Price   NVARCHAR(20),
+    Standard_Cost    NVARCHAR(20),  Active_Flag      NVARCHAR(1)
+);
+BULK INSERT #Stg_Product
+    FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Dim_Product.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', TABLOCK);
+INSERT INTO dbo.Dim_Product
+SELECT CAST(SK_Product AS INT), SKU_Code, Product_Name, Brand, Category,
+       SubCategory, PackType, CAST(Volume_L AS DECIMAL(5,3)),
+       CAST(Alcohol_Pct AS DECIMAL(5,2)), CAST(Is_Alcohol_Free AS BIT),
+       CAST(Is_Premium AS BIT), CAST(Launch_Date AS DATE),
+       NULLIF(NULLIF(Discontinue_Date,''),'NULL'),
+       CAST(Standard_Price AS DECIMAL(10,2)), CAST(Standard_Cost AS DECIMAL(10,2)),
+       CAST(Active_Flag AS BIT)
+FROM #Stg_Product;
+DROP TABLE #Stg_Product;
+SELECT 'Dim_Product' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Dim_Product;
+GO
+
+PRINT 'Chargement Dim_Customer...';
+BULK INSERT dbo.Dim_Customer
+    FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Dim_Customer.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', TABLOCK);
+SELECT 'Dim_Customer' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Dim_Customer;
+GO
+
+PRINT 'Chargement Dim_Geography...';
+BULK INSERT dbo.Dim_Geography
+    FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Dim_Geography.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', TABLOCK);
+UPDATE dbo.Dim_Geography SET Departement = NULL WHERE Departement = '';
+SELECT 'Dim_Geography' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Dim_Geography;
+GO
+
+-- ================================================================
+-- Fact_Sales  (30 fichiers : 0000–0029)
+-- ================================================================
+PRINT 'Chargement Fact_Sales (30 fichiers)...';
+
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0000.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0001.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0002.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0003.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0004.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0005.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0006.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0007.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0008.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0009.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0010.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0011.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0012.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0013.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0014.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0015.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0016.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0017.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0018.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0019.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0020.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0021.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0022.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0023.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0024.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0025.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0026.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0027.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0028.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Sales FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Sales_0029.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+
+UPDATE dbo.Fact_Sales SET Promo_Code = NULL WHERE Promo_Code = '';
+SELECT 'Fact_Sales' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Fact_Sales;
+GO
+
+-- ================================================================
+-- Fact_Delivery  (8 fichiers : 0000–0007)
+-- ================================================================
+PRINT 'Chargement Fact_Delivery (8 fichiers)...';
+
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0000.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0001.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0002.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0003.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0004.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0005.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0006.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Delivery FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Delivery_0007.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+
+SELECT 'Fact_Delivery' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Fact_Delivery;
+GO
+
+-- ================================================================
+-- Fact_Production  (3 fichiers : 0000–0002)
+-- ================================================================
+PRINT 'Chargement Fact_Production (3 fichiers)...';
+
+BULK INSERT dbo.Fact_Production FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Production_0000.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Production FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Production_0001.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+BULK INSERT dbo.Fact_Production FROM 'd:\ATELIER_IT\10-HEINEKEN\HEINEKEN_POC\data_csv\Fact_Production_0002.csv'
+    WITH (FIRSTROW=2, FIELDTERMINATOR=';', ROWTERMINATOR='\n', CODEPAGE='65001', BATCHSIZE=50000, TABLOCK);
+
+UPDATE dbo.Fact_Production SET Downtime_Cause = NULL WHERE Downtime_Cause = '';
+SELECT 'Fact_Production' AS Table_Name, COUNT(*) AS Rows_Loaded FROM dbo.Fact_Production;
+GO
+
+PRINT '=== Chargement FULL terminé. ===';
+GO

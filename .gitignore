@@ -1,0 +1,57 @@
+# ================================================================
+# HeinekenDW Power BI POC — .gitignore
+# ================================================================
+
+# ----- Fichiers Power BI lourds (> 100 MB, limite GitHub) ------
+Rapport_POC_full.pbix
+Doc/Rapport_POC_full.pbix
+*.pbix.bak
+
+# Conserver uniquement le template léger si créé
+# !Rapport_POC_sample.pbix
+# !Rapport_POC.pbit
+
+# ----- Cache Power BI Desktop -----------------------------------
+.pbi/
+*.pbids.bak
+LocalSettings.json
+
+# ----- Données brutes volumineuses (stockées hors repo) ---------
+# Les fichiers CSV de production sont dans data_csv/ hors repo
+# Seuls les échantillons sample_data/ sont versionnés
+data_csv/
+
+# ----- IDE & éditeurs -------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+
+# ----- OS -------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ----- Fichiers temporaires -------------------------------------
+*.tmp
+*.temp
+*.bak
+*.lock
+~$*
+
+# ----- Python (si scripts de génération utilisés) ---------------
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# ----- SQL Server exports temporaires ---------------------------
+*.bcp
+*.fmt
+
+# ----- Claude Code (outils de développement, non pertinent) -----
+.claude/
+CLAUDE.md

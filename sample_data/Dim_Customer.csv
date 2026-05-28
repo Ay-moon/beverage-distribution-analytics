@@ -1,0 +1,801 @@
+﻿SK_Customer;Customer_Code;Customer_Name;Customer_Type;Segment;Account_Manager;Country;City;Credit_Limit;Payment_Terms;Active_Flag;Start_Date
+5000;CRM-BE-00000;Café Belge;CHR;On-Trade;Sophie Martin;Belgique;Liège;363816.0;30 jours net;1;2019-01-01
+5001;CRM-AL-00001;Rewe;GMS;Off-Trade;Thomas Dupont;Allemagne;Dortmund;392513.0;30 jours net;1;2019-01-01
+5002;CRM-FR-00002;Brasserie du Palais;CHR;On-Trade;Julie Lefebvre;France;Nice;216859.0;30 jours net;1;2019-01-01
+5003;CRM-PA-00003;Albert Heijn XL;HM;Off-Trade;Marc Bernard;Pays-Bas;La Haye;420243.0;30 jours net;1;2019-01-01
+5004;CRM-FR-00004;France Boissons;Grossiste;Off-Trade;Isabelle Moreau;France;Marseille;78718.0;30 jours net;1;2019-01-01
+5005;CRM-PA-00005;Café Americain;CHR;On-Trade;Sophie Martin;Pays-Bas;Utrecht;391139.0;30 jours net;1;2019-01-01
+5006;CRM-AL-00006;REWE Logistik;Grossiste;Off-Trade;Thomas Dupont;Allemagne;Cologne;400273.0;30 jours net;1;2019-01-01
+5007;CRM-BE-00007;Colruyt;GMS;Off-Trade;Julie Lefebvre;Belgique;Namur;69712.0;30 jours net;1;2019-01-01
+5008;CRM-ES-00008;Mercadona;GMS;Off-Trade;Marc Bernard;Espagne;Bilbao;485379.0;30 jours net;1;2019-01-01
+5009;CRM-BE-00009;Delhaize;GMS;Off-Trade;Isabelle Moreau;Belgique;Bruges;261300.0;30 jours net;1;2019-01-01
+5010;CRM-FR-00010;Carrefour;GMS;Off-Trade;Sophie Martin;France;Strasbourg;152109.0;30 jours net;1;2019-01-01
+5011;CRM-BE-00011;À la Mort Subite;CHR;On-Trade;Thomas Dupont;Belgique;Liège;424705.0;30 jours net;1;2019-01-01
+5012;CRM-FR-00012;Café de la Paix;CHR;On-Trade;Julie Lefebvre;France;Montpellier;412144.0;30 jours net;1;2019-01-01
+5013;CRM-FR-00013;Pomona;Grossiste;Off-Trade;Marc Bernard;France;Nice;357123.0;30 jours net;1;2019-01-01
+5014;CRM-FR-00014;E.Leclerc;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;404116.0;30 jours net;1;2019-01-01
+5015;CRM-ES-00015;Cerveceria La Latina;CHR;On-Trade;Sophie Martin;Espagne;Madrid;401328.0;30 jours net;1;2019-01-01
+5016;CRM-PA-00016;Heineken NL Direct;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Amsterdam;101539.0;30 jours net;1;2019-01-01
+5017;CRM-BE-00017;Le Cirio;CHR;On-Trade;Julie Lefebvre;Belgique;Bruxelles;304356.0;30 jours net;1;2019-01-01
+5018;CRM-PA-00018;Brouwerij 't IJ;CHR;On-Trade;Marc Bernard;Pays-Bas;Utrecht;301643.0;30 jours net;1;2019-01-01
+5019;CRM-FR-00019;Auchan;GMS;Off-Trade;Isabelle Moreau;France;Nantes;246523.0;30 jours net;1;2019-01-01
+5020;CRM-BE-00020;Carrefour Belgique;GMS;Off-Trade;Sophie Martin;Belgique;Namur;155273.0;30 jours net;1;2019-01-01
+5021;CRM-FR-00021;Intermarché;GMS;Off-Trade;Thomas Dupont;France;Nice;182117.0;30 jours net;1;2019-01-01
+5022;CRM-PA-00022;Heineken Experience Bar;CHR;On-Trade;Julie Lefebvre;Pays-Bas;Utrecht;348941.0;30 jours net;1;2019-01-01
+5023;CRM-ES-00023;El Corte Inglés Logística;Grossiste;Off-Trade;Marc Bernard;Espagne;Malaga;125138.0;30 jours net;1;2019-01-01
+5024;CRM-FR-00024;Casino;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;257845.0;30 jours net;1;2019-01-01
+5025;CRM-PA-00025;Albert Heijn;GMS;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;118540.0;30 jours net;1;2019-01-01
+5026;CRM-BE-00026;Brasserie Bruxelloise;CHR;On-Trade;Thomas Dupont;Belgique;Anvers;185680.0;30 jours net;1;2019-01-01
+5027;CRM-BE-00027;In 't Spinnekopke;CHR;On-Trade;Julie Lefebvre;Belgique;Gand;89442.0;30 jours net;1;2019-01-01
+5028;CRM-AL-00028;Edeka;GMS;Off-Trade;Marc Bernard;Allemagne;Hambourg;364868.0;30 jours net;1;2019-01-01
+5029;CRM-AL-00029;Aldi Sud;GMS;Off-Trade;Isabelle Moreau;Allemagne;Dortmund;400438.0;30 jours net;1;2019-01-01
+5030;CRM-BE-00030;Café Greenwich;CHR;On-Trade;Sophie Martin;Belgique;Bruges;93376.0;30 jours net;1;2019-01-01
+5031;CRM-BE-00031;Cora Hyper;HM;Off-Trade;Thomas Dupont;Belgique;Anvers;141064.0;30 jours net;1;2019-01-01
+5032;CRM-PA-00032;Jumbo;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Utrecht;435476.0;30 jours net;1;2019-01-01
+5033;CRM-ES-00033;Bar El Tigre;CHR;On-Trade;Marc Bernard;Espagne;Barcelone;244442.0;30 jours net;1;2019-01-01
+5034;CRM-PA-00034;Café de Jaren;CHR;On-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;88000.0;30 jours net;1;2019-01-01
+5035;CRM-FR-00035;Transgourmet;Grossiste;Off-Trade;Sophie Martin;France;Strasbourg;272296.0;30 jours net;1;2019-01-01
+5036;CRM-FR-00036;Monoprix;GMS;Off-Trade;Thomas Dupont;France;Strasbourg;314440.0;30 jours net;1;2019-01-01
+5037;CRM-IT-00037;Coop Italia;GMS;Off-Trade;Julie Lefebvre;Italie;Milan;311478.0;30 jours net;1;2019-01-01
+5038;CRM-PA-00038;Plus NL;GMS;Off-Trade;Marc Bernard;Pays-Bas;Rotterdam;481352.0;30 jours net;1;2019-01-01
+5039;CRM-ES-00039;Makro España;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Madrid;87228.0;30 jours net;1;2019-01-01
+5040;CRM-BE-00040;Delhaize Logistics BE;Grossiste;Off-Trade;Sophie Martin;Belgique;Liège;307278.0;30 jours net;1;2019-01-01
+5041;CRM-FR-00041;Davigel;Grossiste;Off-Trade;Thomas Dupont;France;Rennes;199206.0;30 jours net;1;2019-01-01
+5042;CRM-BE-00042;Colruyt Distribution;Grossiste;Off-Trade;Julie Lefebvre;Belgique;Anvers;421831.0;30 jours net;1;2019-01-01
+5043;CRM-FR-00043;Carrefour Hyper;HM;Off-Trade;Marc Bernard;France;Paris;299316.0;30 jours net;1;2019-01-01
+5044;CRM-ES-00044;Carrefour España;GMS;Off-Trade;Isabelle Moreau;Espagne;Madrid;346740.0;30 jours net;1;2019-01-01
+5045;CRM-ES-00045;La Caña Perfecta;CHR;On-Trade;Sophie Martin;Espagne;Barcelone;98483.0;30 jours net;1;2019-01-01
+5046;CRM-FR-00046;Auchan Hyper;HM;Off-Trade;Thomas Dupont;France;Lyon;299684.0;30 jours net;1;2019-01-01
+5047;CRM-ES-00047;Iberia Bebidas Dist.;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Madrid;413713.0;30 jours net;1;2019-01-01
+5048;CRM-AL-00048;Lidl Deutschland;GMS;Off-Trade;Marc Bernard;Allemagne;Francfort;281776.0;30 jours net;1;2019-01-01
+5049;CRM-IT-00049;Esselunga;GMS;Off-Trade;Isabelle Moreau;Italie;Naples;124074.0;30 jours net;1;2019-01-01
+5050;CRM-BE-00050;Albert;GMS;Off-Trade;Sophie Martin;Belgique;Namur;451255.0;30 jours net;1;2019-01-01
+5051;CRM-IT-00051;Bar Centrale;CHR;On-Trade;Thomas Dupont;Italie;Florence;452051.0;30 jours net;1;2019-01-01
+5052;CRM-FR-00052;Metro C&C;Grossiste;Off-Trade;Julie Lefebvre;France;Paris;347748.0;30 jours net;1;2019-01-01
+5053;CRM-FR-00053;France Boissons 2;Grossiste;Off-Trade;Marc Bernard;France;Montpellier;386055.0;30 jours net;1;2019-01-01
+5054;CRM-IT-00054;Carrefour Italia;GMS;Off-Trade;Isabelle Moreau;Italie;Florence;105241.0;30 jours net;1;2019-01-01
+5055;CRM-FR-00055;Le Grand Café;CHR;On-Trade;Sophie Martin;France;Lyon;130671.0;30 jours net;1;2019-01-01
+5056;CRM-IT-00056;Esselunga Logistica;Grossiste;Off-Trade;Thomas Dupont;Italie;Milan;189646.0;30 jours net;1;2019-01-01
+5057;CRM-AL-00057;Hofbrauhaus Munchen;CHR;On-Trade;Julie Lefebvre;Allemagne;Berlin;275334.0;30 jours net;1;2019-01-01
+5058;CRM-FR-00058;Carrefour 2;GMS;Off-Trade;Marc Bernard;France;Marseille;109320.0;30 jours net;1;2019-01-01
+5059;CRM-FR-00059;Brasserie Flo;CHR;On-Trade;Isabelle Moreau;France;Lyon;277848.0;30 jours net;1;2019-01-01
+5060;CRM-PA-00060;Proeflokaal Arendsnest;CHR;On-Trade;Sophie Martin;Pays-Bas;La Haye;411856.0;30 jours net;1;2019-01-01
+5061;CRM-ES-00061;Tapas & Cañas;CHR;On-Trade;Thomas Dupont;Espagne;Barcelone;108976.0;30 jours net;1;2019-01-01
+5062;CRM-IT-00062;Conad;GMS;Off-Trade;Julie Lefebvre;Italie;Milan;185427.0;30 jours net;1;2019-01-01
+5063;CRM-ES-00063;Metro ES;Grossiste;Off-Trade;Marc Bernard;Espagne;Valencia;480030.0;30 jours net;1;2019-01-01
+5064;CRM-IT-00064;Pam Panorama;GMS;Off-Trade;Isabelle Moreau;Italie;Turin;299839.0;30 jours net;1;2019-01-01
+5065;CRM-FR-00065;Bistro de la Gare;CHR;On-Trade;Sophie Martin;France;Paris;113153.0;30 jours net;1;2019-01-01
+5066;CRM-AL-00066;Edeka Suddt.;Grossiste;Off-Trade;Thomas Dupont;Allemagne;Berlin;469860.0;30 jours net;1;2019-01-01
+5067;CRM-BE-00067;Café Belge 2;CHR;On-Trade;Julie Lefebvre;Belgique;Charleroi;403144.0;30 jours net;1;2019-01-01
+5068;CRM-FR-00068;E.Leclerc 2;GMS;Off-Trade;Marc Bernard;France;Toulouse;408568.0;30 jours net;1;2019-01-01
+5069;CRM-PA-00069;Coop NL;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;322707.0;30 jours net;1;2019-01-01
+5070;CRM-PA-00070;Jumbo Foodmarkt;HM;Off-Trade;Sophie Martin;Pays-Bas;Rotterdam;218383.0;30 jours net;1;2019-01-01
+5071;CRM-ES-00071;El Corte Inglés Logística 2;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;440371.0;30 jours net;1;2019-01-01
+5072;CRM-FR-00072;Pomona 2;Grossiste;Off-Trade;Julie Lefebvre;France;Lyon;385706.0;30 jours net;1;2019-01-01
+5073;CRM-FR-00073;Café des Arts;CHR;On-Trade;Marc Bernard;France;Lyon;79951.0;30 jours net;1;2019-01-01
+5074;CRM-FR-00074;Transgourmet 2;Grossiste;Off-Trade;Isabelle Moreau;France;Lyon;189651.0;30 jours net;1;2019-01-01
+5075;CRM-IT-00075;Coop Italia 2;GMS;Off-Trade;Sophie Martin;Italie;Bologne;124489.0;30 jours net;1;2019-01-01
+5076;CRM-FR-00076;Auchan 2;GMS;Off-Trade;Thomas Dupont;France;Lille;59517.0;30 jours net;1;2019-01-01
+5077;CRM-FR-00077;Intermarché 2;GMS;Off-Trade;Julie Lefebvre;France;Marseille;74022.0;30 jours net;1;2019-01-01
+5078;CRM-ES-00078;Makro España 2;Grossiste;Off-Trade;Marc Bernard;Espagne;Malaga;193096.0;30 jours net;1;2019-01-01
+5079;CRM-IT-00079;Metro Italia;Grossiste;Off-Trade;Isabelle Moreau;Italie;Turin;433009.0;30 jours net;1;2019-01-01
+5080;CRM-FR-00080;Casino 2;GMS;Off-Trade;Sophie Martin;France;Nice;162224.0;30 jours net;1;2019-01-01
+5081;CRM-BE-00081;Belgian Beer Dist.;Grossiste;Off-Trade;Thomas Dupont;Belgique;Anvers;72164.0;30 jours net;1;2019-01-01
+5082;CRM-PA-00082;Albert Heijn Logistics;Grossiste;Off-Trade;Julie Lefebvre;Pays-Bas;Tilburg;425056.0;30 jours net;1;2019-01-01
+5083;CRM-IT-00083;Esselunga 2;GMS;Off-Trade;Marc Bernard;Italie;Milan;94601.0;30 jours net;1;2019-01-01
+5084;CRM-IT-00084;Osteria Italiana;CHR;On-Trade;Isabelle Moreau;Italie;Rome;410912.0;30 jours net;1;2019-01-01
+5085;CRM-PA-00085;Café Americain 2;CHR;On-Trade;Sophie Martin;Pays-Bas;Tilburg;400548.0;30 jours net;1;2019-01-01
+5086;CRM-PA-00086;Vomar;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Rotterdam;435907.0;30 jours net;1;2019-01-01
+5087;CRM-BE-00087;Delhaize Logistics BE 2;Grossiste;Off-Trade;Julie Lefebvre;Belgique;Liège;337803.0;30 jours net;1;2019-01-01
+5088;CRM-FR-00088;Monoprix 2;GMS;Off-Trade;Marc Bernard;France;Bordeaux;237600.0;30 jours net;1;2019-01-01
+5089;CRM-BE-00089;Cora;GMS;Off-Trade;Isabelle Moreau;Belgique;Liège;214877.0;30 jours net;1;2019-01-01
+5090;CRM-BE-00090;Colruyt 2;GMS;Off-Trade;Sophie Martin;Belgique;Anvers;183594.0;30 jours net;1;2019-01-01
+5091;CRM-IT-00091;Iper La grande i;HM;Off-Trade;Thomas Dupont;Italie;Gênes;266410.0;30 jours net;1;2019-01-01
+5092;CRM-PA-00092;Albert Heijn 2;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Tilburg;343664.0;30 jours net;1;2019-01-01
+5093;CRM-PA-00093;Brouwerij 't IJ 2;CHR;On-Trade;Marc Bernard;Pays-Bas;Tilburg;334813.0;30 jours net;1;2019-01-01
+5094;CRM-ES-00094;El Corte Inglés;GMS;Off-Trade;Isabelle Moreau;Espagne;Madrid;362659.0;30 jours net;1;2019-01-01
+5095;CRM-FR-00095;Leclerc Drive;HM;Off-Trade;Sophie Martin;France;Lyon;326471.0;30 jours net;1;2019-01-01
+5096;CRM-ES-00096;Dia;GMS;Off-Trade;Thomas Dupont;Espagne;Saragosse;471173.0;30 jours net;1;2019-01-01
+5097;CRM-AL-00097;Netto;GMS;Off-Trade;Julie Lefebvre;Allemagne;Munich;410398.0;30 jours net;1;2019-01-01
+5098;CRM-ES-00098;Iberia Bebidas Dist. 2;Grossiste;Off-Trade;Marc Bernard;Espagne;Bilbao;475712.0;30 jours net;1;2019-01-01
+5099;CRM-PA-00099;Jumbo 2;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;92772.0;30 jours net;1;2019-01-01
+5100;CRM-FR-00100;Le Commerce;CHR;On-Trade;Sophie Martin;France;Marseille;307594.0;30 jours net;1;2019-01-01
+5101;CRM-PA-00101;Jumbo Distributie;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Utrecht;393766.0;30 jours net;1;2019-01-01
+5102;CRM-BE-00102;À la Mort Subite 2;CHR;On-Trade;Julie Lefebvre;Belgique;Anvers;469056.0;30 jours net;1;2019-01-01
+5103;CRM-FR-00103;Carrefour 3;GMS;Off-Trade;Marc Bernard;France;Nantes;89469.0;30 jours net;1;2019-01-01
+5104;CRM-BE-00104;Le Cirio 2;CHR;On-Trade;Isabelle Moreau;Belgique;Namur;352054.0;30 jours net;1;2019-01-01
+5105;CRM-IT-00105;Carrefour Italia 2;GMS;Off-Trade;Sophie Martin;Italie;Bologne;393139.0;30 jours net;1;2019-01-01
+5106;CRM-BE-00106;Delhaize 2;GMS;Off-Trade;Thomas Dupont;Belgique;Liège;120925.0;30 jours net;1;2019-01-01
+5107;CRM-IT-00107;Conad 2;GMS;Off-Trade;Julie Lefebvre;Italie;Naples;247057.0;30 jours net;1;2019-01-01
+5108;CRM-ES-00108;Metro ES 2;Grossiste;Off-Trade;Marc Bernard;Espagne;Barcelone;471263.0;30 jours net;1;2019-01-01
+5109;CRM-BE-00109;Brasserie Bruxelloise 2;CHR;On-Trade;Isabelle Moreau;Belgique;Liège;219362.0;30 jours net;1;2019-01-01
+5110;CRM-ES-00110;Spain Beverages Export;Export;Off-Trade;Sophie Martin;Espagne;Malaga;103315.0;30 jours net;1;2019-01-01
+5111;CRM-PA-00111;Albert Heijn XL 2;HM;Off-Trade;Thomas Dupont;Pays-Bas;Tilburg;104865.0;30 jours net;1;2019-01-01
+5112;CRM-ES-00112;El Corte Inglés Logística 3;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Séville;254443.0;30 jours net;1;2019-01-01
+5113;CRM-FR-00113;Au Bureau;CHR;On-Trade;Marc Bernard;France;Paris;256347.0;30 jours net;1;2019-01-01
+5114;CRM-FR-00114;Davigel 2;Grossiste;Off-Trade;Isabelle Moreau;France;Lille;401582.0;30 jours net;1;2019-01-01
+5115;CRM-AL-00115;Rewe 2;GMS;Off-Trade;Sophie Martin;Allemagne;Dortmund;445640.0;30 jours net;1;2019-01-01
+5116;CRM-ES-00116;Eroski;GMS;Off-Trade;Thomas Dupont;Espagne;Madrid;499597.0;30 jours net;1;2019-01-01
+5117;CRM-ES-00117;El Patio;CHR;On-Trade;Julie Lefebvre;Espagne;Madrid;90698.0;30 jours net;1;2019-01-01
+5118;CRM-FR-00118;Carrefour Hyper 2;HM;Off-Trade;Marc Bernard;France;Lyon;114360.0;30 jours net;1;2019-01-01
+5119;CRM-FR-00119;La Taverne;CHR;On-Trade;Isabelle Moreau;France;Lyon;459787.0;30 jours net;1;2019-01-01
+5120;CRM-FR-00120;Brasserie du Palais 2;CHR;On-Trade;Sophie Martin;France;Paris;73246.0;30 jours net;1;2019-01-01
+5121;CRM-ES-00121;Bar Alemana;CHR;On-Trade;Thomas Dupont;Espagne;Madrid;157349.0;30 jours net;1;2019-01-01
+5122;CRM-FR-00122;Café de la Paix 2;CHR;On-Trade;Julie Lefebvre;France;Strasbourg;467508.0;30 jours net;1;2019-01-01
+5123;CRM-ES-00123;Cerveceria La Latina 2;CHR;On-Trade;Marc Bernard;Espagne;Malaga;427091.0;30 jours net;1;2019-01-01
+5124;CRM-FR-00124;E.Leclerc 3;GMS;Off-Trade;Isabelle Moreau;France;Marseille;277039.0;30 jours net;1;2019-01-01
+5125;CRM-PA-00125;Heineken Experience Bar 2;CHR;On-Trade;Sophie Martin;Pays-Bas;Amsterdam;433009.0;30 jours net;1;2019-01-01
+5126;CRM-ES-00126;Lidl ES;GMS;Off-Trade;Thomas Dupont;Espagne;Madrid;171841.0;30 jours net;1;2019-01-01
+5127;CRM-AL-00127;Augustiner Keller;CHR;On-Trade;Julie Lefebvre;Allemagne;Berlin;325195.0;30 jours net;1;2019-01-01
+5128;CRM-PA-00128;Plus NL 2;GMS;Off-Trade;Marc Bernard;Pays-Bas;Amsterdam;447866.0;30 jours net;1;2019-01-01
+5129;CRM-FR-00129;Le Grand Café 2;CHR;On-Trade;Isabelle Moreau;France;Paris;91274.0;30 jours net;1;2019-01-01
+5130;CRM-AL-00130;Edeka 2;GMS;Off-Trade;Sophie Martin;Allemagne;Francfort;402836.0;30 jours net;1;2019-01-01
+5131;CRM-PA-00131;Café de Jaren 2;CHR;On-Trade;Thomas Dupont;Pays-Bas;La Haye;115309.0;30 jours net;1;2019-01-01
+5132;CRM-FR-00132;Auchan Hyper 2;HM;Off-Trade;Julie Lefebvre;France;Bordeaux;364899.0;30 jours net;1;2019-01-01
+5133;CRM-IT-00133;Birreria Roma;CHR;On-Trade;Marc Bernard;Italie;Palèrme;116798.0;30 jours net;1;2019-01-01
+5134;CRM-BE-00134;Colruyt Distribution 2;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Namur;103648.0;30 jours net;1;2019-01-01
+5135;CRM-FR-00135;Auchan 3;GMS;Off-Trade;Sophie Martin;France;Lille;187117.0;30 jours net;1;2019-01-01
+5136;CRM-PA-00136;Heineken NL Direct 2;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;La Haye;235315.0;30 jours net;1;2019-01-01
+5137;CRM-FR-00137;Metro C&C 2;Grossiste;Off-Trade;Julie Lefebvre;France;Nantes;314738.0;30 jours net;1;2019-01-01
+5138;CRM-FR-00138;Intermarché 3;GMS;Off-Trade;Marc Bernard;France;Toulouse;263360.0;30 jours net;1;2019-01-01
+5139;CRM-PA-00139;Coop NL 2;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;La Haye;304597.0;30 jours net;1;2019-01-01
+5140;CRM-PA-00140;Proeflokaal Arendsnest 2;CHR;On-Trade;Sophie Martin;Pays-Bas;Utrecht;192296.0;30 jours net;1;2019-01-01
+5141;CRM-PA-00141;Café Americain 3;CHR;On-Trade;Thomas Dupont;Pays-Bas;Utrecht;244138.0;30 jours net;1;2019-01-01
+5142;CRM-BE-00142;In 't Spinnekopke 2;CHR;On-Trade;Julie Lefebvre;Belgique;Namur;381518.0;30 jours net;1;2019-01-01
+5143;CRM-IT-00143;Carrefour Ipermercato;HM;Off-Trade;Marc Bernard;Italie;Palèrme;276635.0;30 jours net;1;2019-01-01
+5144;CRM-ES-00144;Makro España 3;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Barcelone;426822.0;30 jours net;1;2019-01-01
+5145;CRM-FR-00145;France Boissons 3;Grossiste;Off-Trade;Sophie Martin;France;Toulouse;82427.0;30 jours net;1;2019-01-01
+5146;CRM-FR-00146;Brasserie Flo 2;CHR;On-Trade;Thomas Dupont;France;Paris;200359.0;30 jours net;1;2019-01-01
+5147;CRM-FR-00147;Casino 3;GMS;Off-Trade;Julie Lefebvre;France;Toulouse;384212.0;30 jours net;1;2019-01-01
+5148;CRM-ES-00148;Mercadona 2;GMS;Off-Trade;Marc Bernard;Espagne;Saragosse;217518.0;30 jours net;1;2019-01-01
+5149;CRM-PA-00149;Vomar 2;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;Tilburg;103853.0;30 jours net;1;2019-01-01
+5150;CRM-AL-00150;Metro Deutschland;Grossiste;Off-Trade;Sophie Martin;Allemagne;Munich;397447.0;30 jours net;1;2019-01-01
+5151;CRM-ES-00151;Carrefour España 2;GMS;Off-Trade;Thomas Dupont;Espagne;Bilbao;367433.0;30 jours net;1;2019-01-01
+5152;CRM-PA-00152;Albert Heijn Logistics 2;Grossiste;Off-Trade;Julie Lefebvre;Pays-Bas;La Haye;144076.0;30 jours net;1;2019-01-01
+5153;CRM-FR-00153;Pomona 3;Grossiste;Off-Trade;Marc Bernard;France;Paris;124658.0;30 jours net;1;2019-01-01
+5154;CRM-AL-00154;Zum Wohl;CHR;On-Trade;Isabelle Moreau;Allemagne;Dortmund;427581.0;30 jours net;1;2019-01-01
+5155;CRM-FR-00155;French Beverages Export;Export;Off-Trade;Sophie Martin;France;Nantes;251711.0;30 jours net;1;2019-01-01
+5156;CRM-FR-00156;Transgourmet 3;Grossiste;Off-Trade;Thomas Dupont;France;Nice;245201.0;30 jours net;1;2019-01-01
+5157;CRM-FR-00157;Davigel 3;Grossiste;Off-Trade;Julie Lefebvre;France;Montpellier;131417.0;30 jours net;1;2019-01-01
+5158;CRM-FR-00158;Leclerc Drive 2;HM;Off-Trade;Marc Bernard;France;Nantes;181427.0;30 jours net;1;2019-01-01
+5159;CRM-PA-00159;Jumbo Distributie 2;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Rotterdam;271980.0;30 jours net;1;2019-01-01
+5160;CRM-FR-00160;Monoprix 3;GMS;Off-Trade;Sophie Martin;France;Nice;336915.0;30 jours net;1;2019-01-01
+5161;CRM-ES-00161;Bar El Tigre 2;CHR;On-Trade;Thomas Dupont;Espagne;Malaga;393306.0;30 jours net;1;2019-01-01
+5162;CRM-BE-00162;Carrefour Belgique 2;GMS;Off-Trade;Julie Lefebvre;Belgique;Bruges;202305.0;30 jours net;1;2019-01-01
+5163;CRM-BE-00163;Café Greenwich 2;CHR;On-Trade;Marc Bernard;Belgique;Liège;395882.0;30 jours net;1;2019-01-01
+5164;CRM-PA-00164;Jumbo Foodmarkt 2;HM;Off-Trade;Isabelle Moreau;Pays-Bas;La Haye;314206.0;30 jours net;1;2019-01-01
+5165;CRM-FR-00165;Carrefour Hyper 3;HM;Off-Trade;Sophie Martin;France;Rennes;274468.0;30 jours net;1;2019-01-01
+5166;CRM-FR-00166;Metro C&C 3;Grossiste;Off-Trade;Thomas Dupont;France;Paris;462802.0;30 jours net;1;2019-01-01
+5167;CRM-FR-00167;Bistro de la Gare 2;CHR;On-Trade;Julie Lefebvre;France;Bordeaux;202485.0;30 jours net;1;2019-01-01
+5168;CRM-FR-00168;Carrefour 4;GMS;Off-Trade;Marc Bernard;France;Nantes;251693.0;30 jours net;1;2019-01-01
+5169;CRM-PA-00169;Albert Heijn 3;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;Tilburg;53292.0;30 jours net;1;2019-01-01
+5170;CRM-ES-00170;El Corte Inglés 2;GMS;Off-Trade;Sophie Martin;Espagne;Séville;491813.0;30 jours net;1;2019-01-01
+5171;CRM-BE-00171;Café Belge 3;CHR;On-Trade;Thomas Dupont;Belgique;Charleroi;392645.0;30 jours net;1;2019-01-01
+5172;CRM-ES-00172;Alcampo;HM;Off-Trade;Julie Lefebvre;Espagne;Barcelone;401902.0;30 jours net;1;2019-01-01
+5173;CRM-FR-00173;Auchan Hyper 3;HM;Off-Trade;Marc Bernard;France;Rennes;379586.0;30 jours net;1;2019-01-01
+5174;CRM-PA-00174;Heineken NL Direct 3;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Tilburg;486417.0;30 jours net;1;2019-01-01
+5175;CRM-FR-00175;Alliance Boissons Intl;Export;Off-Trade;Sophie Martin;France;Strasbourg;380189.0;30 jours net;1;2019-01-01
+5176;CRM-FR-00176;Café des Arts 2;CHR;On-Trade;Thomas Dupont;France;Paris;68426.0;30 jours net;1;2019-01-01
+5177;CRM-BE-00177;À la Mort Subite 3;CHR;On-Trade;Julie Lefebvre;Belgique;Bruxelles;493493.0;30 jours net;1;2019-01-01
+5178;CRM-AL-00178;Getranke Hoffmann;Grossiste;Off-Trade;Marc Bernard;Allemagne;Berlin;407157.0;30 jours net;1;2019-01-01
+5179;CRM-PA-00179;Jumbo 3;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;La Haye;410927.0;30 jours net;1;2019-01-01
+5180;CRM-ES-00180;Carrefour Hiper ES;HM;Off-Trade;Sophie Martin;Espagne;Barcelone;217716.0;30 jours net;1;2019-01-01
+5181;CRM-FR-00181;E.Leclerc 4;GMS;Off-Trade;Thomas Dupont;France;Paris;353888.0;30 jours net;1;2019-01-01
+5182;CRM-ES-00182;La Caña Perfecta 2;CHR;On-Trade;Julie Lefebvre;Espagne;Madrid;382744.0;30 jours net;1;2019-01-01
+5183;CRM-FR-00183;Le Commerce 2;CHR;On-Trade;Marc Bernard;France;Nice;155541.0;30 jours net;1;2019-01-01
+5184;CRM-IT-00184;Cantina Milanese;CHR;On-Trade;Isabelle Moreau;Italie;Turin;281583.0;30 jours net;1;2019-01-01
+5185;CRM-FR-00185;Au Bureau 2;CHR;On-Trade;Sophie Martin;France;Paris;230610.0;30 jours net;1;2019-01-01
+5186;CRM-ES-00186;Alcampo 2;HM;Off-Trade;Thomas Dupont;Espagne;Barcelone;433752.0;30 jours net;1;2019-01-01
+5187;CRM-IT-00187;Pam Panorama 2;GMS;Off-Trade;Julie Lefebvre;Italie;Rome;184525.0;30 jours net;1;2019-01-01
+5188;CRM-BE-00188;Belgian Beer Dist. 2;Grossiste;Off-Trade;Marc Bernard;Belgique;Bruxelles;448951.0;30 jours net;1;2019-01-01
+5189;CRM-FR-00189;Auchan 4;GMS;Off-Trade;Isabelle Moreau;France;Toulouse;203867.0;30 jours net;1;2019-01-01
+5190;CRM-ES-00190;Tapas & Cañas 2;CHR;On-Trade;Sophie Martin;Espagne;Séville;183363.0;30 jours net;1;2019-01-01
+5191;CRM-FR-00191;France Boissons 4;Grossiste;Off-Trade;Thomas Dupont;France;Rennes;308692.0;30 jours net;1;2019-01-01
+5192;CRM-ES-00192;Spain Beverages Export 2;Export;Off-Trade;Julie Lefebvre;Espagne;Malaga;226566.0;30 jours net;1;2019-01-01
+5193;CRM-BE-00193;Carrefour Hyper BE;HM;Off-Trade;Marc Bernard;Belgique;Charleroi;110465.0;30 jours net;1;2019-01-01
+5194;CRM-FR-00194;Pomona 4;Grossiste;Off-Trade;Isabelle Moreau;France;Toulouse;57951.0;30 jours net;1;2019-01-01
+5195;CRM-PA-00195;Albert Heijn Logistics 3;Grossiste;Off-Trade;Sophie Martin;Pays-Bas;Rotterdam;204482.0;30 jours net;1;2019-01-01
+5196;CRM-AL-00196;REWE Logistik 2;Grossiste;Off-Trade;Thomas Dupont;Allemagne;Dortmund;293385.0;30 jours net;1;2019-01-01
+5197;CRM-IT-00197;Coop Italia 3;GMS;Off-Trade;Julie Lefebvre;Italie;Bologne;155794.0;30 jours net;1;2019-01-01
+5198;CRM-IT-00198;Esselunga 3;GMS;Off-Trade;Marc Bernard;Italie;Naples;384043.0;30 jours net;1;2019-01-01
+5199;CRM-ES-00199;Iberia Bebidas Dist. 3;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Séville;184722.0;30 jours net;1;2019-01-01
+5200;CRM-FR-00200;Intermarché 4;GMS;Off-Trade;Sophie Martin;France;Marseille;443441.0;30 jours net;1;2019-01-01
+5201;CRM-PA-00201;Plus NL 3;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Amsterdam;406388.0;30 jours net;1;2019-01-01
+5202;CRM-BE-00202;Le Cirio 3;CHR;On-Trade;Julie Lefebvre;Belgique;Namur;497616.0;30 jours net;1;2019-01-01
+5203;CRM-ES-00203;El Patio 2;CHR;On-Trade;Marc Bernard;Espagne;Séville;456149.0;30 jours net;1;2019-01-01
+5204;CRM-FR-00204;La Taverne 2;CHR;On-Trade;Isabelle Moreau;France;Marseille;95852.0;30 jours net;1;2019-01-01
+5205;CRM-AL-00205;Biergarten Chinesischer Turm;CHR;On-Trade;Sophie Martin;Allemagne;Cologne;280729.0;30 jours net;1;2019-01-01
+5206;CRM-FR-00206;Transgourmet 4;Grossiste;Off-Trade;Thomas Dupont;France;Rennes;96351.0;30 jours net;1;2019-01-01
+5207;CRM-FR-00207;Casino 4;GMS;Off-Trade;Julie Lefebvre;France;Rennes;79489.0;30 jours net;1;2019-01-01
+5208;CRM-PA-00208;Jumbo Distributie 3;Grossiste;Off-Trade;Marc Bernard;Pays-Bas;Eindhoven;72932.0;30 jours net;1;2019-01-01
+5209;CRM-BE-00209;Albert 2;GMS;Off-Trade;Isabelle Moreau;Belgique;Gand;77238.0;30 jours net;1;2019-01-01
+5210;CRM-FR-00210;Brasserie du Palais 3;CHR;On-Trade;Sophie Martin;France;Rennes;227357.0;30 jours net;1;2019-01-01
+5211;CRM-FR-00211;Davigel 4;Grossiste;Off-Trade;Thomas Dupont;France;Toulouse;100432.0;30 jours net;1;2019-01-01
+5212;CRM-FR-00212;Leclerc Drive 3;HM;Off-Trade;Julie Lefebvre;France;Marseille;270276.0;30 jours net;1;2019-01-01
+5213;CRM-BE-00213;Cora 2;GMS;Off-Trade;Marc Bernard;Belgique;Liège;401262.0;30 jours net;1;2019-01-01
+5214;CRM-FR-00214;Café de la Paix 3;CHR;On-Trade;Isabelle Moreau;France;Lyon;159117.0;30 jours net;1;2019-01-01
+5215;CRM-ES-00215;Metro ES 3;Grossiste;Off-Trade;Sophie Martin;Espagne;Valencia;152714.0;30 jours net;1;2019-01-01
+5216;CRM-IT-00216;Carrefour Italia 3;GMS;Off-Trade;Thomas Dupont;Italie;Turin;257346.0;30 jours net;1;2019-01-01
+5217;CRM-FR-00217;Le Grand Café 3;CHR;On-Trade;Julie Lefebvre;France;Paris;71318.0;30 jours net;1;2019-01-01
+5218;CRM-IT-00218;Conad 3;GMS;Off-Trade;Marc Bernard;Italie;Milan;134745.0;30 jours net;1;2019-01-01
+5219;CRM-FR-00219;Monoprix 4;GMS;Off-Trade;Isabelle Moreau;France;Paris;329067.0;30 jours net;1;2019-01-01
+5220;CRM-PA-00220;Coop NL 3;GMS;Off-Trade;Sophie Martin;Pays-Bas;Rotterdam;432246.0;30 jours net;1;2019-01-01
+5221;CRM-IT-00221;Pam Panorama 3;GMS;Off-Trade;Thomas Dupont;Italie;Palèrme;328604.0;30 jours net;1;2019-01-01
+5222;CRM-ES-00222;Dia 2;GMS;Off-Trade;Julie Lefebvre;Espagne;Bilbao;164419.0;30 jours net;1;2019-01-01
+5223;CRM-BE-00223;Cora Hyper 2;HM;Off-Trade;Marc Bernard;Belgique;Bruges;321541.0;30 jours net;1;2019-01-01
+5224;CRM-BE-00224;Belgian Beverages Intl;Export;Off-Trade;Isabelle Moreau;Belgique;Bruges;193280.0;30 jours net;1;2019-01-01
+5225;CRM-PA-00225;Brouwerij 't IJ 3;CHR;On-Trade;Sophie Martin;Pays-Bas;Eindhoven;147360.0;30 jours net;1;2019-01-01
+5226;CRM-FR-00226;Metro C&C 4;Grossiste;Off-Trade;Thomas Dupont;France;Nice;63426.0;30 jours net;1;2019-01-01
+5227;CRM-FR-00227;Carrefour 5;GMS;Off-Trade;Julie Lefebvre;France;Paris;124469.0;30 jours net;1;2019-01-01
+5228;CRM-ES-00228;Bar Alemana 2;CHR;On-Trade;Marc Bernard;Espagne;Valencia;192719.0;30 jours net;1;2019-01-01
+5229;CRM-PA-00229;Albert Heijn XL 3;HM;Off-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;106712.0;30 jours net;1;2019-01-01
+5230;CRM-ES-00230;Eroski 2;GMS;Off-Trade;Sophie Martin;Espagne;Madrid;278282.0;30 jours net;1;2019-01-01
+5231;CRM-FR-00231;French Beverages Export 2;Export;Off-Trade;Thomas Dupont;France;Marseille;57461.0;30 jours net;1;2019-01-01
+5232;CRM-PA-00232;Netherlands Beverages Export;Export;Off-Trade;Julie Lefebvre;Pays-Bas;La Haye;453786.0;30 jours net;1;2019-01-01
+5233;CRM-PA-00233;Jumbo Foodmarkt 3;HM;Off-Trade;Marc Bernard;Pays-Bas;Amsterdam;329806.0;30 jours net;1;2019-01-01
+5234;CRM-FR-00234;E.Leclerc 5;GMS;Off-Trade;Isabelle Moreau;France;Bordeaux;182640.0;30 jours net;1;2019-01-01
+5235;CRM-ES-00235;Cerveceria La Latina 3;CHR;On-Trade;Sophie Martin;Espagne;Saragosse;58172.0;30 jours net;1;2019-01-01
+5236;CRM-FR-00236;France Boissons 5;Grossiste;Off-Trade;Thomas Dupont;France;Nice;164149.0;30 jours net;1;2019-01-01
+5237;CRM-PA-00237;Heineken Experience Bar 3;CHR;On-Trade;Julie Lefebvre;Pays-Bas;Tilburg;228275.0;30 jours net;1;2019-01-01
+5238;CRM-ES-00238;Bar El Tigre 3;CHR;On-Trade;Marc Bernard;Espagne;Malaga;391290.0;30 jours net;1;2019-01-01
+5239;CRM-BE-00239;Belgian Beverages Intl 2;Export;Off-Trade;Isabelle Moreau;Belgique;Liège;281562.0;30 jours net;1;2019-01-01
+5240;CRM-ES-00240;Lidl ES 2;GMS;Off-Trade;Sophie Martin;Espagne;Valencia;233583.0;30 jours net;1;2019-01-01
+5241;CRM-IT-00241;Coop Italia 4;GMS;Off-Trade;Thomas Dupont;Italie;Palèrme;227753.0;30 jours net;1;2019-01-01
+5242;CRM-FR-00242;Brasserie Flo 3;CHR;On-Trade;Julie Lefebvre;France;Toulouse;130299.0;30 jours net;1;2019-01-01
+5243;CRM-IT-00243;Esselunga 4;GMS;Off-Trade;Marc Bernard;Italie;Florence;460662.0;30 jours net;1;2019-01-01
+5244;CRM-BE-00244;Colruyt 3;GMS;Off-Trade;Isabelle Moreau;Belgique;Namur;445265.0;30 jours net;1;2019-01-01
+5245;CRM-PA-00245;Heineken NL Direct 4;Grossiste;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;383772.0;30 jours net;1;2019-01-01
+5246;CRM-ES-00246;La Caña Perfecta 3;CHR;On-Trade;Thomas Dupont;Espagne;Bilbao;97077.0;30 jours net;1;2019-01-01
+5247;CRM-IT-00247;Iper La grande i 2;HM;Off-Trade;Julie Lefebvre;Italie;Palèrme;409144.0;30 jours net;1;2019-01-01
+5248;CRM-FR-00248;Auchan 5;GMS;Off-Trade;Marc Bernard;France;Bordeaux;60413.0;30 jours net;1;2019-01-01
+5249;CRM-BE-00249;Belgian Beverages Intl 3;Export;Off-Trade;Isabelle Moreau;Belgique;Bruges;373691.0;30 jours net;1;2019-01-01
+5250;CRM-BE-00250;Carrefour Hyper BE 2;HM;Off-Trade;Sophie Martin;Belgique;Charleroi;323934.0;30 jours net;1;2019-01-01
+5251;CRM-BE-00251;Delhaize Logistics BE 3;Grossiste;Off-Trade;Thomas Dupont;Belgique;Gand;320799.0;30 jours net;1;2019-01-01
+5252;CRM-BE-00252;Cora Hyper 3;HM;Off-Trade;Julie Lefebvre;Belgique;Bruxelles;219743.0;30 jours net;1;2019-01-01
+5253;CRM-FR-00253;Pomona 5;Grossiste;Off-Trade;Marc Bernard;France;Lyon;123292.0;30 jours net;1;2019-01-01
+5254;CRM-FR-00254;Bistro de la Gare 3;CHR;On-Trade;Isabelle Moreau;France;Paris;159619.0;30 jours net;1;2019-01-01
+5255;CRM-ES-00255;Mercadona 3;GMS;Off-Trade;Sophie Martin;Espagne;Bilbao;446466.0;30 jours net;1;2019-01-01
+5256;CRM-FR-00256;Intermarché 5;GMS;Off-Trade;Thomas Dupont;France;Rennes;284906.0;30 jours net;1;2019-01-01
+5257;CRM-FR-00257;Transgourmet 5;Grossiste;Off-Trade;Julie Lefebvre;France;Lyon;70328.0;30 jours net;1;2019-01-01
+5258;CRM-AL-00258;Edeka Suddt. 2;Grossiste;Off-Trade;Marc Bernard;Allemagne;Berlin;272978.0;30 jours net;1;2019-01-01
+5259;CRM-FR-00259;Casino 5;GMS;Off-Trade;Isabelle Moreau;France;Strasbourg;182648.0;30 jours net;1;2019-01-01
+5260;CRM-IT-00260;Enoteca Toscana;CHR;On-Trade;Sophie Martin;Italie;Bologne;493056.0;30 jours net;1;2019-01-01
+5261;CRM-AL-00261;German Beverages GmbH;Export;Off-Trade;Thomas Dupont;Allemagne;Dortmund;82320.0;30 jours net;1;2019-01-01
+5262;CRM-FR-00262;Monoprix 5;GMS;Off-Trade;Julie Lefebvre;France;Lyon;93640.0;30 jours net;1;2019-01-01
+5263;CRM-PA-00263;Café de Jaren 3;CHR;On-Trade;Marc Bernard;Pays-Bas;Utrecht;294064.0;30 jours net;1;2019-01-01
+5264;CRM-FR-00264;Carrefour 6;GMS;Off-Trade;Isabelle Moreau;France;Bordeaux;433370.0;30 jours net;1;2019-01-01
+5265;CRM-ES-00265;El Corte Inglés Logística 4;Grossiste;Off-Trade;Sophie Martin;Espagne;Barcelone;183215.0;30 jours net;1;2019-01-01
+5266;CRM-BE-00266;Colruyt Distribution 3;Grossiste;Off-Trade;Thomas Dupont;Belgique;Bruxelles;397559.0;30 jours net;1;2019-01-01
+5267;CRM-IT-00267;Carrefour Italia 4;GMS;Off-Trade;Julie Lefebvre;Italie;Bologne;104295.0;30 jours net;1;2019-01-01
+5268;CRM-FR-00268;Carrefour Hyper 4;HM;Off-Trade;Marc Bernard;France;Bordeaux;430915.0;30 jours net;1;2019-01-01
+5269;CRM-BE-00269;Delhaize 3;GMS;Off-Trade;Isabelle Moreau;Belgique;Anvers;252437.0;30 jours net;1;2019-01-01
+5270;CRM-ES-00270;Carrefour España 3;GMS;Off-Trade;Sophie Martin;Espagne;Madrid;443559.0;30 jours net;1;2019-01-01
+5271;CRM-PA-00271;Vomar 3;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Tilburg;161783.0;30 jours net;1;2019-01-01
+5272;CRM-FR-00272;E.Leclerc 6;GMS;Off-Trade;Julie Lefebvre;France;Paris;449595.0;30 jours net;1;2019-01-01
+5273;CRM-PA-00273;Proeflokaal Arendsnest 3;CHR;On-Trade;Marc Bernard;Pays-Bas;Tilburg;270774.0;30 jours net;1;2019-01-01
+5274;CRM-PA-00274;Albert Heijn Logistics 4;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;109290.0;30 jours net;1;2019-01-01
+5275;CRM-AL-00275;Aldi Sud 2;GMS;Off-Trade;Sophie Martin;Allemagne;Cologne;266914.0;30 jours net;1;2019-01-01
+5276;CRM-FR-00276;Alliance Boissons Intl 2;Export;Off-Trade;Thomas Dupont;France;Bordeaux;143473.0;30 jours net;1;2019-01-01
+5277;CRM-FR-00277;Auchan 6;GMS;Off-Trade;Julie Lefebvre;France;Nantes;103529.0;30 jours net;1;2019-01-01
+5278;CRM-FR-00278;Auchan Hyper 4;HM;Off-Trade;Marc Bernard;France;Rennes;259256.0;30 jours net;1;2019-01-01
+5279;CRM-PA-00279;Jumbo Distributie 4;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Utrecht;134258.0;30 jours net;1;2019-01-01
+5280;CRM-ES-00280;Spain Beverages Export 3;Export;Off-Trade;Sophie Martin;Espagne;Malaga;260942.0;30 jours net;1;2019-01-01
+5281;CRM-IT-00281;Conad 4;GMS;Off-Trade;Thomas Dupont;Italie;Gênes;203624.0;30 jours net;1;2019-01-01
+5282;CRM-FR-00282;Intermarché 6;GMS;Off-Trade;Julie Lefebvre;France;Paris;330219.0;30 jours net;1;2019-01-01
+5283;CRM-ES-00283;Tapas & Cañas 3;CHR;On-Trade;Marc Bernard;Espagne;Malaga;145380.0;30 jours net;1;2019-01-01
+5284;CRM-BE-00284;Carrefour Hyper BE 3;HM;Off-Trade;Isabelle Moreau;Belgique;Gand;51039.0;30 jours net;1;2019-01-01
+5285;CRM-FR-00285;French Beverages Export 3;Export;Off-Trade;Sophie Martin;France;Strasbourg;77928.0;30 jours net;1;2019-01-01
+5286;CRM-FR-00286;Davigel 5;Grossiste;Off-Trade;Thomas Dupont;France;Bordeaux;334527.0;30 jours net;1;2019-01-01
+5287;CRM-IT-00287;D-Drink Italia;Grossiste;Off-Trade;Julie Lefebvre;Italie;Rome;193620.0;30 jours net;1;2019-01-01
+5288;CRM-BE-00288;Brasserie Bruxelloise 3;CHR;On-Trade;Marc Bernard;Belgique;Gand;319863.0;30 jours net;1;2019-01-01
+5289;CRM-AL-00289;Metro Deutschland 2;Grossiste;Off-Trade;Isabelle Moreau;Allemagne;Francfort;204221.0;30 jours net;1;2019-01-01
+5290;CRM-ES-00290;El Corte Inglés 3;GMS;Off-Trade;Sophie Martin;Espagne;Bilbao;68114.0;30 jours net;1;2019-01-01
+5291;CRM-IT-00291;Esselunga Logistica 2;Grossiste;Off-Trade;Thomas Dupont;Italie;Bologne;387328.0;30 jours net;1;2019-01-01
+5292;CRM-PA-00292;Netherlands Beverages Export 2;Export;Off-Trade;Julie Lefebvre;Pays-Bas;Eindhoven;186116.0;30 jours net;1;2019-01-01
+5293;CRM-BE-00293;Cora Hyper 4;HM;Off-Trade;Marc Bernard;Belgique;Charleroi;382330.0;30 jours net;1;2019-01-01
+5294;CRM-PA-00294;Heineken NL Direct 5;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;279020.0;30 jours net;1;2019-01-01
+5295;CRM-BE-00295;Carrefour Hyper BE 4;HM;Off-Trade;Sophie Martin;Belgique;Bruges;341182.0;30 jours net;1;2019-01-01
+5296;CRM-BE-00296;Carrefour Belgique 3;GMS;Off-Trade;Thomas Dupont;Belgique;Liège;106613.0;30 jours net;1;2019-01-01
+5297;CRM-ES-00297;Dia 3;GMS;Off-Trade;Julie Lefebvre;Espagne;Séville;344983.0;30 jours net;1;2019-01-01
+5298;CRM-FR-00298;Café des Arts 3;CHR;On-Trade;Marc Bernard;France;Nice;139014.0;30 jours net;1;2019-01-01
+5299;CRM-IT-00299;Bar Centrale 2;CHR;On-Trade;Isabelle Moreau;Italie;Naples;161006.0;30 jours net;1;2019-01-01
+5300;CRM-FR-00300;Le Commerce 3;CHR;On-Trade;Sophie Martin;France;Nice;112395.0;30 jours net;1;2019-01-01
+5301;CRM-ES-00301;Eroski 3;GMS;Off-Trade;Thomas Dupont;Espagne;Barcelone;459647.0;30 jours net;1;2019-01-01
+5302;CRM-PA-00302;Albert Heijn 4;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Utrecht;478815.0;30 jours net;1;2019-01-01
+5303;CRM-FR-00303;Au Bureau 3;CHR;On-Trade;Marc Bernard;France;Strasbourg;331465.0;30 jours net;1;2019-01-01
+5304;CRM-AL-00304;Lidl Deutschland 2;GMS;Off-Trade;Isabelle Moreau;Allemagne;Cologne;358442.0;30 jours net;1;2019-01-01
+5305;CRM-BE-00305;Albert 3;GMS;Off-Trade;Sophie Martin;Belgique;Gand;443798.0;30 jours net;1;2019-01-01
+5306;CRM-BE-00306;In 't Spinnekopke 3;CHR;On-Trade;Thomas Dupont;Belgique;Anvers;434293.0;30 jours net;1;2019-01-01
+5307;CRM-PA-00307;Jumbo 4;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Tilburg;270421.0;30 jours net;1;2019-01-01
+5308;CRM-FR-00308;La Taverne 3;CHR;On-Trade;Marc Bernard;France;Montpellier;460702.0;30 jours net;1;2019-01-01
+5309;CRM-ES-00309;Carrefour Hiper ES 2;HM;Off-Trade;Isabelle Moreau;Espagne;Barcelone;490192.0;30 jours net;1;2019-01-01
+5310;CRM-ES-00310;El Patio 3;CHR;On-Trade;Sophie Martin;Espagne;Barcelone;266273.0;30 jours net;1;2019-01-01
+5311;CRM-FR-00311;Metro C&C 5;Grossiste;Off-Trade;Thomas Dupont;France;Montpellier;340169.0;30 jours net;1;2019-01-01
+5312;CRM-FR-00312;Casino 6;GMS;Off-Trade;Julie Lefebvre;France;Lille;234492.0;30 jours net;1;2019-01-01
+5313;CRM-ES-00313;Lidl ES 3;GMS;Off-Trade;Marc Bernard;Espagne;Saragosse;437256.0;30 jours net;1;2019-01-01
+5314;CRM-FR-00314;Monoprix 6;GMS;Off-Trade;Isabelle Moreau;France;Paris;408880.0;30 jours net;1;2019-01-01
+5315;CRM-FR-00315;Brasserie du Palais 4;CHR;On-Trade;Sophie Martin;France;Toulouse;398451.0;30 jours net;1;2019-01-01
+5316;CRM-BE-00316;Cora 3;GMS;Off-Trade;Thomas Dupont;Belgique;Liège;136666.0;30 jours net;1;2019-01-01
+5317;CRM-BE-00317;Colruyt 4;GMS;Off-Trade;Julie Lefebvre;Belgique;Namur;328851.0;30 jours net;1;2019-01-01
+5318;CRM-AL-00318;Real Markt;HM;Off-Trade;Marc Bernard;Allemagne;Francfort;112099.0;30 jours net;1;2019-01-01
+5319;CRM-FR-00319;Café de la Paix 4;CHR;On-Trade;Isabelle Moreau;France;Paris;448182.0;30 jours net;1;2019-01-01
+5320;CRM-FR-00320;Le Grand Café 4;CHR;On-Trade;Sophie Martin;France;Strasbourg;129360.0;30 jours net;1;2019-01-01
+5321;CRM-PA-00321;Albert Heijn Logistics 5;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Eindhoven;275345.0;30 jours net;1;2019-01-01
+5322;CRM-ES-00322;Bar Alemana 3;CHR;On-Trade;Julie Lefebvre;Espagne;Madrid;499740.0;30 jours net;1;2019-01-01
+5323;CRM-FR-00323;France Boissons 6;Grossiste;Off-Trade;Marc Bernard;France;Rennes;377529.0;30 jours net;1;2019-01-01
+5324;CRM-FR-00324;Alliance Boissons Intl 3;Export;Off-Trade;Isabelle Moreau;France;Toulouse;241150.0;30 jours net;1;2019-01-01
+5325;CRM-ES-00325;Mercadona 4;GMS;Off-Trade;Sophie Martin;Espagne;Séville;209002.0;30 jours net;1;2019-01-01
+5326;CRM-ES-00326;Cerveceria La Latina 4;CHR;On-Trade;Thomas Dupont;Espagne;Bilbao;237500.0;30 jours net;1;2019-01-01
+5327;CRM-ES-00327;Carrefour España 4;GMS;Off-Trade;Julie Lefebvre;Espagne;Malaga;410625.0;30 jours net;1;2019-01-01
+5328;CRM-IT-00328;Metro Italia 2;Grossiste;Off-Trade;Marc Bernard;Italie;Naples;445581.0;30 jours net;1;2019-01-01
+5329;CRM-FR-00329;Carrefour 7;GMS;Off-Trade;Isabelle Moreau;France;Marseille;290228.0;30 jours net;1;2019-01-01
+5330;CRM-FR-00330;E.Leclerc 7;GMS;Off-Trade;Sophie Martin;France;Lyon;246342.0;30 jours net;1;2019-01-01
+5331;CRM-FR-00331;Brasserie Flo 4;CHR;On-Trade;Thomas Dupont;France;Paris;343516.0;30 jours net;1;2019-01-01
+5332;CRM-FR-00332;Bistro de la Gare 4;CHR;On-Trade;Julie Lefebvre;France;Paris;437360.0;30 jours net;1;2019-01-01
+5333;CRM-PA-00333;Café Americain 4;CHR;On-Trade;Marc Bernard;Pays-Bas;Amsterdam;418640.0;30 jours net;1;2019-01-01
+5334;CRM-BE-00334;Delhaize 4;GMS;Off-Trade;Isabelle Moreau;Belgique;Liège;165853.0;30 jours net;1;2019-01-01
+5335;CRM-PA-00335;Brouwerij 't IJ 4;CHR;On-Trade;Sophie Martin;Pays-Bas;Eindhoven;387620.0;30 jours net;1;2019-01-01
+5336;CRM-BE-00336;Belgian Beer Dist. 3;Grossiste;Off-Trade;Thomas Dupont;Belgique;Gand;143771.0;30 jours net;1;2019-01-01
+5337;CRM-FR-00337;Café des Arts 4;CHR;On-Trade;Julie Lefebvre;France;Lyon;88692.0;30 jours net;1;2019-01-01
+5338;CRM-FR-00338;Auchan 7;GMS;Off-Trade;Marc Bernard;France;Paris;229328.0;30 jours net;1;2019-01-01
+5339;CRM-FR-00339;French Beverages Export 4;Export;Off-Trade;Isabelle Moreau;France;Nice;344093.0;30 jours net;1;2019-01-01
+5340;CRM-BE-00340;Delhaize Logistics BE 4;Grossiste;Off-Trade;Sophie Martin;Belgique;Anvers;489018.0;30 jours net;1;2019-01-01
+5341;CRM-FR-00341;Leclerc Drive 4;HM;Off-Trade;Thomas Dupont;France;Nice;149359.0;30 jours net;1;2019-01-01
+5342;CRM-FR-00342;Le Commerce 4;CHR;On-Trade;Julie Lefebvre;France;Lyon;304889.0;30 jours net;1;2019-01-01
+5343;CRM-ES-00343;Makro España 4;Grossiste;Off-Trade;Marc Bernard;Espagne;Malaga;369740.0;30 jours net;1;2019-01-01
+5344;CRM-FR-00344;Intermarché 7;GMS;Off-Trade;Isabelle Moreau;France;Rennes;268786.0;30 jours net;1;2019-01-01
+5345;CRM-BE-00345;Carrefour Belgique 4;GMS;Off-Trade;Sophie Martin;Belgique;Charleroi;391060.0;30 jours net;1;2019-01-01
+5346;CRM-PA-00346;Heineken Experience Bar 4;CHR;On-Trade;Thomas Dupont;Pays-Bas;Amsterdam;171814.0;30 jours net;1;2019-01-01
+5347;CRM-FR-00347;Pomona 6;Grossiste;Off-Trade;Julie Lefebvre;France;Bordeaux;303843.0;30 jours net;1;2019-01-01
+5348;CRM-FR-00348;Au Bureau 4;CHR;On-Trade;Marc Bernard;France;Toulouse;145525.0;30 jours net;1;2019-01-01
+5349;CRM-PA-00349;Albert Heijn XL 4;HM;Off-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;127382.0;30 jours net;1;2019-01-01
+5350;CRM-BE-00350;Cora Hyper 5;HM;Off-Trade;Sophie Martin;Belgique;Bruges;470994.0;30 jours net;1;2019-01-01
+5351;CRM-FR-00351;Casino 7;GMS;Off-Trade;Thomas Dupont;France;Lille;313597.0;30 jours net;1;2019-01-01
+5352;CRM-ES-00352;El Corte Inglés 4;GMS;Off-Trade;Julie Lefebvre;Espagne;Madrid;94621.0;30 jours net;1;2019-01-01
+5353;CRM-BE-00353;Albert 4;GMS;Off-Trade;Marc Bernard;Belgique;Anvers;129262.0;30 jours net;1;2019-01-01
+5354;CRM-IT-00354;Pam Panorama 4;GMS;Off-Trade;Isabelle Moreau;Italie;Rome;212341.0;30 jours net;1;2019-01-01
+5355;CRM-BE-00355;Cora 4;GMS;Off-Trade;Sophie Martin;Belgique;Gand;169163.0;30 jours net;1;2019-01-01
+5356;CRM-FR-00356;La Taverne 4;CHR;On-Trade;Thomas Dupont;France;Montpellier;468350.0;30 jours net;1;2019-01-01
+5357;CRM-FR-00357;Monoprix 7;GMS;Off-Trade;Julie Lefebvre;France;Nice;101897.0;30 jours net;1;2019-01-01
+5358;CRM-FR-00358;Brasserie du Palais 5;CHR;On-Trade;Marc Bernard;France;Lyon;389422.0;30 jours net;1;2019-01-01
+5359;CRM-PA-00359;Café de Jaren 4;CHR;On-Trade;Isabelle Moreau;Pays-Bas;Tilburg;498505.0;30 jours net;1;2019-01-01
+5360;CRM-BE-00360;Colruyt 5;GMS;Off-Trade;Sophie Martin;Belgique;Bruxelles;476890.0;30 jours net;1;2019-01-01
+5361;CRM-ES-00361;Iberia Bebidas Dist. 4;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;126654.0;30 jours net;1;2019-01-01
+5362;CRM-BE-00362;Belgian Beverages Intl 4;Export;Off-Trade;Julie Lefebvre;Belgique;Liège;486898.0;30 jours net;1;2019-01-01
+5363;CRM-BE-00363;Colruyt Distribution 4;Grossiste;Off-Trade;Marc Bernard;Belgique;Liège;313139.0;30 jours net;1;2019-01-01
+5364;CRM-FR-00364;Carrefour 8;GMS;Off-Trade;Isabelle Moreau;France;Lyon;96478.0;30 jours net;1;2019-01-01
+5365;CRM-PA-00365;Jumbo Foodmarkt 4;HM;Off-Trade;Sophie Martin;Pays-Bas;Rotterdam;211403.0;30 jours net;1;2019-01-01
+5366;CRM-BE-00366;Belgian Beer Dist. 4;Grossiste;Off-Trade;Thomas Dupont;Belgique;Bruges;467046.0;30 jours net;1;2019-01-01
+5367;CRM-BE-00367;Carrefour Hyper BE 5;HM;Off-Trade;Julie Lefebvre;Belgique;Charleroi;198168.0;30 jours net;1;2019-01-01
+5368;CRM-PA-00368;Jumbo Distributie 5;Grossiste;Off-Trade;Marc Bernard;Pays-Bas;La Haye;346439.0;30 jours net;1;2019-01-01
+5369;CRM-FR-00369;Transgourmet 6;Grossiste;Off-Trade;Isabelle Moreau;France;Lille;205579.0;30 jours net;1;2019-01-01
+5370;CRM-FR-00370;Davigel 6;Grossiste;Off-Trade;Sophie Martin;France;Toulouse;375401.0;30 jours net;1;2019-01-01
+5371;CRM-FR-00371;Metro C&C 6;Grossiste;Off-Trade;Thomas Dupont;France;Marseille;303203.0;30 jours net;1;2019-01-01
+5372;CRM-FR-00372;Café de la Paix 5;CHR;On-Trade;Julie Lefebvre;France;Lille;467377.0;30 jours net;1;2019-01-01
+5373;CRM-ES-00373;Metro ES 4;Grossiste;Off-Trade;Marc Bernard;Espagne;Malaga;73659.0;30 jours net;1;2019-01-01
+5374;CRM-BE-00374;Cora Hyper 6;HM;Off-Trade;Isabelle Moreau;Belgique;Bruxelles;310540.0;30 jours net;1;2019-01-01
+5375;CRM-FR-00375;E.Leclerc 8;GMS;Off-Trade;Sophie Martin;France;Rennes;356188.0;30 jours net;1;2019-01-01
+5376;CRM-FR-00376;France Boissons 7;Grossiste;Off-Trade;Thomas Dupont;France;Toulouse;433465.0;30 jours net;1;2019-01-01
+5377;CRM-BE-00377;Delhaize Logistics BE 5;Grossiste;Off-Trade;Julie Lefebvre;Belgique;Bruges;52463.0;30 jours net;1;2019-01-01
+5378;CRM-FR-00378;Le Grand Café 5;CHR;On-Trade;Marc Bernard;France;Nice;217877.0;30 jours net;1;2019-01-01
+5379;CRM-FR-00379;Pomona 7;Grossiste;Off-Trade;Isabelle Moreau;France;Nice;122265.0;30 jours net;1;2019-01-01
+5380;CRM-BE-00380;Café Greenwich 3;CHR;On-Trade;Sophie Martin;Belgique;Anvers;484437.0;30 jours net;1;2019-01-01
+5381;CRM-IT-00381;Italian Beverages Group;Export;Off-Trade;Thomas Dupont;Italie;Palèrme;134424.0;30 jours net;1;2019-01-01
+5382;CRM-IT-00382;D-Drink Italia 2;Grossiste;Off-Trade;Julie Lefebvre;Italie;Palèrme;95498.0;30 jours net;1;2019-01-01
+5383;CRM-BE-00383;Café Belge 4;CHR;On-Trade;Marc Bernard;Belgique;Gand;303977.0;30 jours net;1;2019-01-01
+5384;CRM-PA-00384;Netherlands Beverages Export 3;Export;Off-Trade;Isabelle Moreau;Pays-Bas;Tilburg;216493.0;30 jours net;1;2019-01-01
+5385;CRM-FR-00385;Transgourmet 7;Grossiste;Off-Trade;Sophie Martin;France;Bordeaux;407638.0;30 jours net;1;2019-01-01
+5386;CRM-FR-00386;Brasserie Flo 5;CHR;On-Trade;Thomas Dupont;France;Strasbourg;443450.0;30 jours net;1;2019-01-01
+5387;CRM-PA-00387;Plus NL 4;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Rotterdam;258654.0;30 jours net;1;2019-01-01
+5388;CRM-FR-00388;Bistro de la Gare 5;CHR;On-Trade;Marc Bernard;France;Nantes;219530.0;30 jours net;1;2019-01-01
+5389;CRM-FR-00389;Café des Arts 5;CHR;On-Trade;Isabelle Moreau;France;Strasbourg;257777.0;30 jours net;1;2019-01-01
+5390;CRM-FR-00390;Davigel 7;Grossiste;Off-Trade;Sophie Martin;France;Bordeaux;134813.0;30 jours net;1;2019-01-01
+5391;CRM-FR-00391;Auchan 8;GMS;Off-Trade;Thomas Dupont;France;Marseille;476294.0;30 jours net;1;2019-01-01
+5392;CRM-ES-00392;El Corte Inglés Logística 5;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Valencia;86331.0;30 jours net;1;2019-01-01
+5393;CRM-IT-00393;Osteria Italiana 2;CHR;On-Trade;Marc Bernard;Italie;Florence;335405.0;30 jours net;1;2019-01-01
+5394;CRM-BE-00394;Colruyt Distribution 5;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Gand;290570.0;30 jours net;1;2019-01-01
+5395;CRM-AL-00395;German Beverages GmbH 2;Export;Off-Trade;Sophie Martin;Allemagne;Munich;68180.0;30 jours net;1;2019-01-01
+5396;CRM-FR-00396;Le Commerce 5;CHR;On-Trade;Thomas Dupont;France;Lille;70302.0;30 jours net;1;2019-01-01
+5397;CRM-ES-00397;Alcampo 3;HM;Off-Trade;Julie Lefebvre;Espagne;Bilbao;102877.0;30 jours net;1;2019-01-01
+5398;CRM-ES-00398;Dia 4;GMS;Off-Trade;Marc Bernard;Espagne;Bilbao;290704.0;30 jours net;1;2019-01-01
+5399;CRM-PA-00399;Albert Heijn XL 5;HM;Off-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;228755.0;30 jours net;1;2019-01-01
+5400;CRM-FR-00400;Metro C&C 7;Grossiste;Off-Trade;Sophie Martin;France;Marseille;189794.0;30 jours net;1;2019-01-01
+5401;CRM-FR-00401;Intermarché 8;GMS;Off-Trade;Thomas Dupont;France;Rennes;483968.0;30 jours net;1;2019-01-01
+5402;CRM-IT-00402;Coop Italia 5;GMS;Off-Trade;Julie Lefebvre;Italie;Rome;423509.0;30 jours net;1;2019-01-01
+5403;CRM-ES-00403;Spain Beverages Export 4;Export;Off-Trade;Marc Bernard;Espagne;Saragosse;474522.0;30 jours net;1;2019-01-01
+5404;CRM-ES-00404;Eroski 4;GMS;Off-Trade;Isabelle Moreau;Espagne;Valencia;294573.0;30 jours net;1;2019-01-01
+5405;CRM-AL-00405;Kaufland;HM;Off-Trade;Sophie Martin;Allemagne;Cologne;367177.0;30 jours net;1;2019-01-01
+5406;CRM-BE-00406;Belgian Beer Dist. 5;Grossiste;Off-Trade;Thomas Dupont;Belgique;Namur;212720.0;30 jours net;1;2019-01-01
+5407;CRM-FR-00407;France Boissons 8;Grossiste;Off-Trade;Julie Lefebvre;France;Bordeaux;84846.0;30 jours net;1;2019-01-01
+5408;CRM-BE-00408;À la Mort Subite 4;CHR;On-Trade;Marc Bernard;Belgique;Anvers;325499.0;30 jours net;1;2019-01-01
+5409;CRM-FR-00409;Casino 8;GMS;Off-Trade;Isabelle Moreau;France;Rennes;142619.0;30 jours net;1;2019-01-01
+5410;CRM-FR-00410;Alliance Boissons Intl 4;Export;Off-Trade;Sophie Martin;France;Bordeaux;471280.0;30 jours net;1;2019-01-01
+5411;CRM-FR-00411;French Beverages Export 5;Export;Off-Trade;Thomas Dupont;France;Lille;72103.0;30 jours net;1;2019-01-01
+5412;CRM-FR-00412;Monoprix 8;GMS;Off-Trade;Julie Lefebvre;France;Marseille;305856.0;30 jours net;1;2019-01-01
+5413;CRM-PA-00413;Jumbo Foodmarkt 5;HM;Off-Trade;Marc Bernard;Pays-Bas;Rotterdam;331695.0;30 jours net;1;2019-01-01
+5414;CRM-ES-00414;Lidl ES 4;GMS;Off-Trade;Isabelle Moreau;Espagne;Bilbao;438862.0;30 jours net;1;2019-01-01
+5415;CRM-FR-00415;Carrefour Hyper 5;HM;Off-Trade;Sophie Martin;France;Nantes;90761.0;30 jours net;1;2019-01-01
+5416;CRM-BE-00416;Delhaize 5;GMS;Off-Trade;Thomas Dupont;Belgique;Charleroi;220239.0;30 jours net;1;2019-01-01
+5417;CRM-PA-00417;Proeflokaal Arendsnest 4;CHR;On-Trade;Julie Lefebvre;Pays-Bas;Tilburg;132264.0;30 jours net;1;2019-01-01
+5418;CRM-ES-00418;Mercadona 5;GMS;Off-Trade;Marc Bernard;Espagne;Barcelone;245642.0;30 jours net;1;2019-01-01
+5419;CRM-ES-00419;Carrefour España 5;GMS;Off-Trade;Isabelle Moreau;Espagne;Saragosse;125993.0;30 jours net;1;2019-01-01
+5420;CRM-FR-00420;Auchan Hyper 5;HM;Off-Trade;Sophie Martin;France;Nice;273941.0;30 jours net;1;2019-01-01
+5421;CRM-PA-00421;Heineken NL Direct 6;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Amsterdam;246500.0;30 jours net;1;2019-01-01
+5422;CRM-BE-00422;Belgian Beverages Intl 5;Export;Off-Trade;Julie Lefebvre;Belgique;Liège;239795.0;30 jours net;1;2019-01-01
+5423;CRM-PA-00423;Coop NL 4;GMS;Off-Trade;Marc Bernard;Pays-Bas;La Haye;152585.0;30 jours net;1;2019-01-01
+5424;CRM-FR-00424;Au Bureau 5;CHR;On-Trade;Isabelle Moreau;France;Nantes;261052.0;30 jours net;1;2019-01-01
+5425;CRM-BE-00425;Carrefour Hyper BE 6;HM;Off-Trade;Sophie Martin;Belgique;Namur;77149.0;30 jours net;1;2019-01-01
+5426;CRM-PA-00426;Café Americain 5;CHR;On-Trade;Thomas Dupont;Pays-Bas;Eindhoven;242676.0;30 jours net;1;2019-01-01
+5427;CRM-IT-00427;Birreria Roma 2;CHR;On-Trade;Julie Lefebvre;Italie;Bologne;333979.0;30 jours net;1;2019-01-01
+5428;CRM-ES-00428;El Corte Inglés 5;GMS;Off-Trade;Marc Bernard;Espagne;Malaga;482264.0;30 jours net;1;2019-01-01
+5429;CRM-BE-00429;Delhaize Logistics BE 6;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Charleroi;415455.0;30 jours net;1;2019-01-01
+5430;CRM-ES-00430;Makro España 5;Grossiste;Off-Trade;Sophie Martin;Espagne;Séville;146973.0;30 jours net;1;2019-01-01
+5431;CRM-FR-00431;La Taverne 5;CHR;On-Trade;Thomas Dupont;France;Lille;139363.0;30 jours net;1;2019-01-01
+5432;CRM-ES-00432;Bar El Tigre 4;CHR;On-Trade;Julie Lefebvre;Espagne;Barcelone;172664.0;30 jours net;1;2019-01-01
+5433;CRM-AL-00433;Netto 2;GMS;Off-Trade;Marc Bernard;Allemagne;Dortmund;119490.0;30 jours net;1;2019-01-01
+5434;CRM-FR-00434;Carrefour 9;GMS;Off-Trade;Isabelle Moreau;France;Toulouse;447272.0;30 jours net;1;2019-01-01
+5435;CRM-ES-00435;La Caña Perfecta 4;CHR;On-Trade;Sophie Martin;Espagne;Séville;128831.0;30 jours net;1;2019-01-01
+5436;CRM-BE-00436;Colruyt Distribution 6;Grossiste;Off-Trade;Thomas Dupont;Belgique;Bruges;173043.0;30 jours net;1;2019-01-01
+5437;CRM-FR-00437;E.Leclerc 9;GMS;Off-Trade;Julie Lefebvre;France;Marseille;297608.0;30 jours net;1;2019-01-01
+5438;CRM-FR-00438;Brasserie du Palais 6;CHR;On-Trade;Marc Bernard;France;Bordeaux;401995.0;30 jours net;1;2019-01-01
+5439;CRM-ES-00439;Tapas & Cañas 4;CHR;On-Trade;Isabelle Moreau;Espagne;Séville;251708.0;30 jours net;1;2019-01-01
+5440;CRM-FR-00440;Café de la Paix 6;CHR;On-Trade;Sophie Martin;France;Toulouse;129360.0;30 jours net;1;2019-01-01
+5441;CRM-BE-00441;Belgian Beer Dist. 6;Grossiste;Off-Trade;Thomas Dupont;Belgique;Gand;158417.0;30 jours net;1;2019-01-01
+5442;CRM-FR-00442;Le Grand Café 6;CHR;On-Trade;Julie Lefebvre;France;Lyon;108901.0;30 jours net;1;2019-01-01
+5443;CRM-FR-00443;Pomona 8;Grossiste;Off-Trade;Marc Bernard;France;Toulouse;216173.0;30 jours net;1;2019-01-01
+5444;CRM-ES-00444;Dia 5;GMS;Off-Trade;Isabelle Moreau;Espagne;Madrid;274069.0;30 jours net;1;2019-01-01
+5445;CRM-IT-00445;Cantina Milanese 2;CHR;On-Trade;Sophie Martin;Italie;Florence;499473.0;30 jours net;1;2019-01-01
+5446;CRM-IT-00446;Enoteca Toscana 2;CHR;On-Trade;Thomas Dupont;Italie;Bologne;406153.0;30 jours net;1;2019-01-01
+5447;CRM-FR-00447;Transgourmet 8;Grossiste;Off-Trade;Julie Lefebvre;France;Nice;57112.0;30 jours net;1;2019-01-01
+5448;CRM-BE-00448;Delhaize Logistics BE 7;Grossiste;Off-Trade;Marc Bernard;Belgique;Liège;305675.0;30 jours net;1;2019-01-01
+5449;CRM-ES-00449;Iberia Bebidas Dist. 5;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Valencia;98896.0;30 jours net;1;2019-01-01
+5450;CRM-ES-00450;Eroski 5;GMS;Off-Trade;Sophie Martin;Espagne;Madrid;497671.0;30 jours net;1;2019-01-01
+5451;CRM-IT-00451;Carrefour Ipermercato 2;HM;Off-Trade;Thomas Dupont;Italie;Bologne;191457.0;30 jours net;1;2019-01-01
+5452;CRM-FR-00452;Davigel 8;Grossiste;Off-Trade;Julie Lefebvre;France;Nice;472462.0;30 jours net;1;2019-01-01
+5453;CRM-PA-00453;Vomar 4;GMS;Off-Trade;Marc Bernard;Pays-Bas;Utrecht;183335.0;30 jours net;1;2019-01-01
+5454;CRM-FR-00454;Auchan 9;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;477182.0;30 jours net;1;2019-01-01
+5455;CRM-ES-00455;Metro ES 5;Grossiste;Off-Trade;Sophie Martin;Espagne;Madrid;356598.0;30 jours net;1;2019-01-01
+5456;CRM-FR-00456;Intermarché 9;GMS;Off-Trade;Thomas Dupont;France;Lyon;169120.0;30 jours net;1;2019-01-01
+5457;CRM-FR-00457;Leclerc Drive 5;HM;Off-Trade;Julie Lefebvre;France;Montpellier;354969.0;30 jours net;1;2019-01-01
+5458;CRM-FR-00458;Brasserie Flo 6;CHR;On-Trade;Marc Bernard;France;Rennes;484033.0;30 jours net;1;2019-01-01
+5459;CRM-BE-00459;Carrefour Belgique 5;GMS;Off-Trade;Isabelle Moreau;Belgique;Anvers;244632.0;30 jours net;1;2019-01-01
+5460;CRM-ES-00460;Lidl ES 5;GMS;Off-Trade;Sophie Martin;Espagne;Saragosse;220243.0;30 jours net;1;2019-01-01
+5461;CRM-FR-00461;Bistro de la Gare 6;CHR;On-Trade;Thomas Dupont;France;Montpellier;51938.0;30 jours net;1;2019-01-01
+5462;CRM-AL-00462;Getranke Hoffmann 2;Grossiste;Off-Trade;Julie Lefebvre;Allemagne;Dortmund;143599.0;30 jours net;1;2019-01-01
+5463;CRM-ES-00463;El Corte Inglés Logística 6;Grossiste;Off-Trade;Marc Bernard;Espagne;Madrid;90069.0;30 jours net;1;2019-01-01
+5464;CRM-ES-00464;Makro España 6;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Barcelone;134976.0;30 jours net;1;2019-01-01
+5465;CRM-BE-00465;Albert 5;GMS;Off-Trade;Sophie Martin;Belgique;Gand;265738.0;30 jours net;1;2019-01-01
+5466;CRM-PA-00466;Albert Heijn XL 6;HM;Off-Trade;Thomas Dupont;Pays-Bas;Eindhoven;492344.0;30 jours net;1;2019-01-01
+5467;CRM-BE-00467;Colruyt Distribution 7;Grossiste;Off-Trade;Julie Lefebvre;Belgique;Charleroi;465506.0;30 jours net;1;2019-01-01
+5468;CRM-ES-00468;Mercadona 6;GMS;Off-Trade;Marc Bernard;Espagne;Madrid;94005.0;30 jours net;1;2019-01-01
+5469;CRM-FR-00469;Metro C&C 8;Grossiste;Off-Trade;Isabelle Moreau;France;Montpellier;133419.0;30 jours net;1;2019-01-01
+5470;CRM-FR-00470;France Boissons 9;Grossiste;Off-Trade;Sophie Martin;France;Lyon;458422.0;30 jours net;1;2019-01-01
+5471;CRM-FR-00471;Café des Arts 6;CHR;On-Trade;Thomas Dupont;France;Montpellier;173360.0;30 jours net;1;2019-01-01
+5472;CRM-FR-00472;Casino 9;GMS;Off-Trade;Julie Lefebvre;France;Paris;230922.0;30 jours net;1;2019-01-01
+5473;CRM-ES-00473;Carrefour España 6;GMS;Off-Trade;Marc Bernard;Espagne;Bilbao;229638.0;30 jours net;1;2019-01-01
+5474;CRM-FR-00474;Monoprix 9;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;402307.0;30 jours net;1;2019-01-01
+5475;CRM-IT-00475;Esselunga 5;GMS;Off-Trade;Sophie Martin;Italie;Gênes;432949.0;30 jours net;1;2019-01-01
+5476;CRM-FR-00476;Le Commerce 6;CHR;On-Trade;Thomas Dupont;France;Lille;440341.0;30 jours net;1;2019-01-01
+5477;CRM-PA-00477;Albert Heijn 5;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Amsterdam;391985.0;30 jours net;1;2019-01-01
+5478;CRM-ES-00478;El Corte Inglés 6;GMS;Off-Trade;Marc Bernard;Espagne;Barcelone;377769.0;30 jours net;1;2019-01-01
+5479;CRM-IT-00479;Esselunga Logistica 3;Grossiste;Off-Trade;Isabelle Moreau;Italie;Florence;287356.0;30 jours net;1;2019-01-01
+5480;CRM-ES-00480;El Patio 4;CHR;On-Trade;Sophie Martin;Espagne;Barcelone;179535.0;30 jours net;1;2019-01-01
+5481;CRM-FR-00481;Carrefour 10;GMS;Off-Trade;Thomas Dupont;France;Montpellier;276294.0;30 jours net;1;2019-01-01
+5482;CRM-PA-00482;Albert Heijn Logistics 6;Grossiste;Off-Trade;Julie Lefebvre;Pays-Bas;Tilburg;404101.0;30 jours net;1;2019-01-01
+5483;CRM-FR-00483;Carrefour Hyper 6;HM;Off-Trade;Marc Bernard;France;Bordeaux;381435.0;30 jours net;1;2019-01-01
+5484;CRM-PA-00484;Brouwerij 't IJ 5;CHR;On-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;407855.0;30 jours net;1;2019-01-01
+5485;CRM-ES-00485;Spain Beverages Export 5;Export;Off-Trade;Sophie Martin;Espagne;Barcelone;463037.0;30 jours net;1;2019-01-01
+5486;CRM-BE-00486;Belgian Beverages Intl 6;Export;Off-Trade;Thomas Dupont;Belgique;Gand;263270.0;30 jours net;1;2019-01-01
+5487;CRM-FR-00487;Alliance Boissons Intl 5;Export;Off-Trade;Julie Lefebvre;France;Strasbourg;235569.0;30 jours net;1;2019-01-01
+5488;CRM-FR-00488;Auchan Hyper 6;HM;Off-Trade;Marc Bernard;France;Lille;222252.0;30 jours net;1;2019-01-01
+5489;CRM-IT-00489;Italian Beverages Group 2;Export;Off-Trade;Isabelle Moreau;Italie;Bologne;185594.0;30 jours net;1;2019-01-01
+5490;CRM-FR-00490;Au Bureau 6;CHR;On-Trade;Sophie Martin;France;Lyon;346316.0;30 jours net;1;2019-01-01
+5491;CRM-FR-00491;La Taverne 6;CHR;On-Trade;Thomas Dupont;France;Nantes;149071.0;30 jours net;1;2019-01-01
+5492;CRM-PA-00492;Heineken Experience Bar 5;CHR;On-Trade;Julie Lefebvre;Pays-Bas;Utrecht;74844.0;30 jours net;1;2019-01-01
+5493;CRM-IT-00493;Carrefour Italia 5;GMS;Off-Trade;Marc Bernard;Italie;Turin;63902.0;30 jours net;1;2019-01-01
+5494;CRM-IT-00494;Metro Italia 3;Grossiste;Off-Trade;Isabelle Moreau;Italie;Bologne;387368.0;30 jours net;1;2019-01-01
+5495;CRM-IT-00495;Conad 5;GMS;Off-Trade;Sophie Martin;Italie;Milan;385731.0;30 jours net;1;2019-01-01
+5496;CRM-FR-00496;Leclerc Drive 6;HM;Off-Trade;Thomas Dupont;France;Nantes;400671.0;30 jours net;1;2019-01-01
+5497;CRM-FR-00497;E.Leclerc 10;GMS;Off-Trade;Julie Lefebvre;France;Lille;62232.0;30 jours net;1;2019-01-01
+5498;CRM-ES-00498;Spain Beverages Export 6;Export;Off-Trade;Marc Bernard;Espagne;Madrid;384798.0;30 jours net;1;2019-01-01
+5499;CRM-BE-00499;Belgian Beer Dist. 7;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Charleroi;252290.0;30 jours net;1;2019-01-01
+5500;CRM-FR-00500;Brasserie du Palais 7;CHR;On-Trade;Sophie Martin;France;Paris;415289.0;30 jours net;1;2019-01-01
+5501;CRM-PA-00501;Jumbo 5;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Tilburg;113462.0;30 jours net;1;2019-01-01
+5502;CRM-IT-00502;Italian Beverages Group 3;Export;Off-Trade;Julie Lefebvre;Italie;Gênes;199473.0;30 jours net;1;2019-01-01
+5503;CRM-FR-00503;Auchan 10;GMS;Off-Trade;Marc Bernard;France;Rennes;90501.0;30 jours net;1;2019-01-01
+5504;CRM-FR-00504;Intermarché 10;GMS;Off-Trade;Isabelle Moreau;France;Paris;83326.0;30 jours net;1;2019-01-01
+5505;CRM-ES-00505;Dia 6;GMS;Off-Trade;Sophie Martin;Espagne;Bilbao;311108.0;30 jours net;1;2019-01-01
+5506;CRM-PA-00506;Café de Jaren 5;CHR;On-Trade;Thomas Dupont;Pays-Bas;La Haye;337310.0;30 jours net;1;2019-01-01
+5507;CRM-ES-00507;Iberia Bebidas Dist. 6;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Bilbao;251327.0;30 jours net;1;2019-01-01
+5508;CRM-BE-00508;Cora 5;GMS;Off-Trade;Marc Bernard;Belgique;Bruxelles;408457.0;30 jours net;1;2019-01-01
+5509;CRM-FR-00509;Casino 10;GMS;Off-Trade;Isabelle Moreau;France;Marseille;160859.0;30 jours net;1;2019-01-01
+5510;CRM-FR-00510;Café de la Paix 7;CHR;On-Trade;Sophie Martin;France;Rennes;435384.0;30 jours net;1;2019-01-01
+5511;CRM-ES-00511;Eroski 6;GMS;Off-Trade;Thomas Dupont;Espagne;Saragosse;188449.0;30 jours net;1;2019-01-01
+5512;CRM-ES-00512;Lidl ES 6;GMS;Off-Trade;Julie Lefebvre;Espagne;Saragosse;182759.0;30 jours net;1;2019-01-01
+5513;CRM-FR-00513;Pomona 9;Grossiste;Off-Trade;Marc Bernard;France;Rennes;299429.0;30 jours net;1;2019-01-01
+5514;CRM-PA-00514;Proeflokaal Arendsnest 5;CHR;On-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;110786.0;30 jours net;1;2019-01-01
+5515;CRM-ES-00515;Bar Alemana 4;CHR;On-Trade;Sophie Martin;Espagne;Saragosse;357165.0;30 jours net;1;2019-01-01
+5516;CRM-BE-00516;Colruyt 6;GMS;Off-Trade;Thomas Dupont;Belgique;Bruxelles;89020.0;30 jours net;1;2019-01-01
+5517;CRM-BE-00517;Delhaize 6;GMS;Off-Trade;Julie Lefebvre;Belgique;Gand;384308.0;30 jours net;1;2019-01-01
+5518;CRM-ES-00518;Mercadona 7;GMS;Off-Trade;Marc Bernard;Espagne;Séville;392190.0;30 jours net;1;2019-01-01
+5519;CRM-BE-00519;Delhaize Logistics BE 8;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Liège;328874.0;30 jours net;1;2019-01-01
+5520;CRM-BE-00520;Cora Hyper 7;HM;Off-Trade;Sophie Martin;Belgique;Namur;320899.0;30 jours net;1;2019-01-01
+5521;CRM-FR-00521;Le Grand Café 7;CHR;On-Trade;Thomas Dupont;France;Lille;282059.0;30 jours net;1;2019-01-01
+5522;CRM-IT-00522;D-Drink Italia 3;Grossiste;Off-Trade;Julie Lefebvre;Italie;Naples;260744.0;30 jours net;1;2019-01-01
+5523;CRM-BE-00523;Belgian Beverages Intl 7;Export;Off-Trade;Marc Bernard;Belgique;Liège;131398.0;30 jours net;1;2019-01-01
+5524;CRM-FR-00524;Monoprix 10;GMS;Off-Trade;Isabelle Moreau;France;Nantes;244376.0;30 jours net;1;2019-01-01
+5525;CRM-ES-00525;Cerveceria La Latina 5;CHR;On-Trade;Sophie Martin;Espagne;Madrid;64467.0;30 jours net;1;2019-01-01
+5526;CRM-FR-00526;Transgourmet 9;Grossiste;Off-Trade;Thomas Dupont;France;Marseille;125314.0;30 jours net;1;2019-01-01
+5527;CRM-FR-00527;Brasserie Flo 7;CHR;On-Trade;Julie Lefebvre;France;Rennes;338703.0;30 jours net;1;2019-01-01
+5528;CRM-ES-00528;Metro ES 6;Grossiste;Off-Trade;Marc Bernard;Espagne;Barcelone;457606.0;30 jours net;1;2019-01-01
+5529;CRM-ES-00529;El Corte Inglés Logística 7;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Barcelone;432379.0;30 jours net;1;2019-01-01
+5530;CRM-FR-00530;French Beverages Export 6;Export;Off-Trade;Sophie Martin;France;Strasbourg;162695.0;30 jours net;1;2019-01-01
+5531;CRM-PA-00531;Plus NL 5;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Rotterdam;497085.0;30 jours net;1;2019-01-01
+5532;CRM-PA-00532;Netherlands Beverages Export 4;Export;Off-Trade;Julie Lefebvre;Pays-Bas;La Haye;436987.0;30 jours net;1;2019-01-01
+5533;CRM-FR-00533;Carrefour Hyper 7;HM;Off-Trade;Marc Bernard;France;Strasbourg;287844.0;30 jours net;1;2019-01-01
+5534;CRM-FR-00534;Bistro de la Gare 7;CHR;On-Trade;Isabelle Moreau;France;Rennes;493529.0;30 jours net;1;2019-01-01
+5535;CRM-IT-00535;Italian Beverages Group 4;Export;Off-Trade;Sophie Martin;Italie;Turin;409302.0;30 jours net;1;2019-01-01
+5536;CRM-FR-00536;Carrefour 11;GMS;Off-Trade;Thomas Dupont;France;Strasbourg;302350.0;30 jours net;1;2019-01-01
+5537;CRM-PA-00537;Jumbo Distributie 6;Grossiste;Off-Trade;Julie Lefebvre;Pays-Bas;Utrecht;233745.0;30 jours net;1;2019-01-01
+5538;CRM-FR-00538;Café des Arts 7;CHR;On-Trade;Marc Bernard;France;Bordeaux;107252.0;30 jours net;1;2019-01-01
+5539;CRM-IT-00539;Pam Panorama 5;GMS;Off-Trade;Isabelle Moreau;Italie;Naples;250827.0;30 jours net;1;2019-01-01
+5540;CRM-ES-00540;Carrefour España 7;GMS;Off-Trade;Sophie Martin;Espagne;Bilbao;59520.0;30 jours net;1;2019-01-01
+5541;CRM-FR-00541;E.Leclerc 11;GMS;Off-Trade;Thomas Dupont;France;Nantes;345143.0;30 jours net;1;2019-01-01
+5542;CRM-FR-00542;Auchan 11;GMS;Off-Trade;Julie Lefebvre;France;Paris;311777.0;30 jours net;1;2019-01-01
+5543;CRM-ES-00543;El Corte Inglés 7;GMS;Off-Trade;Marc Bernard;Espagne;Madrid;119929.0;30 jours net;1;2019-01-01
+5544;CRM-BE-00544;Le Cirio 4;CHR;On-Trade;Isabelle Moreau;Belgique;Charleroi;82309.0;30 jours net;1;2019-01-01
+5545;CRM-IT-00545;Bar Centrale 3;CHR;On-Trade;Sophie Martin;Italie;Turin;54958.0;30 jours net;1;2019-01-01
+5546;CRM-IT-00546;Coop Italia 6;GMS;Off-Trade;Thomas Dupont;Italie;Naples;117518.0;30 jours net;1;2019-01-01
+5547;CRM-ES-00547;Dia 7;GMS;Off-Trade;Julie Lefebvre;Espagne;Séville;376168.0;30 jours net;1;2019-01-01
+5548;CRM-AL-00548;REWE Logistik 3;Grossiste;Off-Trade;Marc Bernard;Allemagne;Dortmund;185122.0;30 jours net;1;2019-01-01
+5549;CRM-BE-00549;Colruyt Distribution 8;Grossiste;Off-Trade;Isabelle Moreau;Belgique;Liège;150987.0;30 jours net;1;2019-01-01
+5550;CRM-BE-00550;Carrefour Belgique 6;GMS;Off-Trade;Sophie Martin;Belgique;Liège;58297.0;30 jours net;1;2019-01-01
+5551;CRM-PA-00551;Heineken NL Direct 7;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Eindhoven;324682.0;30 jours net;1;2019-01-01
+5552;CRM-ES-00552;Bar El Tigre 5;CHR;On-Trade;Julie Lefebvre;Espagne;Barcelone;96259.0;30 jours net;1;2019-01-01
+5553;CRM-PA-00553;Albert Heijn Logistics 7;Grossiste;Off-Trade;Marc Bernard;Pays-Bas;Eindhoven;160505.0;30 jours net;1;2019-01-01
+5554;CRM-FR-00554;Intermarché 11;GMS;Off-Trade;Isabelle Moreau;France;Nantes;236269.0;30 jours net;1;2019-01-01
+5555;CRM-ES-00555;Eroski 7;GMS;Off-Trade;Sophie Martin;Espagne;Séville;466559.0;30 jours net;1;2019-01-01
+5556;CRM-IT-00556;Esselunga 6;GMS;Off-Trade;Thomas Dupont;Italie;Palèrme;466233.0;30 jours net;1;2019-01-01
+5557;CRM-FR-00557;Alliance Boissons Intl 6;Export;Off-Trade;Julie Lefebvre;France;Paris;393359.0;30 jours net;1;2019-01-01
+5558;CRM-IT-00558;Italian Beverages Group 5;Export;Off-Trade;Marc Bernard;Italie;Rome;297646.0;30 jours net;1;2019-01-01
+5559;CRM-ES-00559;Lidl ES 7;GMS;Off-Trade;Isabelle Moreau;Espagne;Bilbao;326223.0;30 jours net;1;2019-01-01
+5560;CRM-BE-00560;Brasserie Bruxelloise 4;CHR;On-Trade;Sophie Martin;Belgique;Charleroi;119111.0;30 jours net;1;2019-01-01
+5561;CRM-FR-00561;Le Commerce 7;CHR;On-Trade;Thomas Dupont;France;Nantes;378401.0;30 jours net;1;2019-01-01
+5562;CRM-BE-00562;In 't Spinnekopke 4;CHR;On-Trade;Julie Lefebvre;Belgique;Bruges;190496.0;30 jours net;1;2019-01-01
+5563;CRM-ES-00563;Spain Beverages Export 7;Export;Off-Trade;Marc Bernard;Espagne;Séville;216045.0;30 jours net;1;2019-01-01
+5564;CRM-FR-00564;Casino 11;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;474156.0;30 jours net;1;2019-01-01
+5565;CRM-FR-00565;Au Bureau 7;CHR;On-Trade;Sophie Martin;France;Lille;436803.0;30 jours net;1;2019-01-01
+5566;CRM-IT-00566;Esselunga Logistica 4;Grossiste;Off-Trade;Thomas Dupont;Italie;Bologne;328397.0;30 jours net;1;2019-01-01
+5567;CRM-FR-00567;Auchan Hyper 7;HM;Off-Trade;Julie Lefebvre;France;Lyon;361817.0;30 jours net;1;2019-01-01
+5568;CRM-FR-00568;French Beverages Export 7;Export;Off-Trade;Marc Bernard;France;Bordeaux;353388.0;30 jours net;1;2019-01-01
+5569;CRM-FR-00569;Monoprix 11;GMS;Off-Trade;Isabelle Moreau;France;Paris;263888.0;30 jours net;1;2019-01-01
+5570;CRM-FR-00570;La Taverne 7;CHR;On-Trade;Sophie Martin;France;Lille;430565.0;30 jours net;1;2019-01-01
+5571;CRM-ES-00571;Makro España 7;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;250875.0;30 jours net;1;2019-01-01
+5572;CRM-ES-00572;Spain Beverages Export 8;Export;Off-Trade;Julie Lefebvre;Espagne;Barcelone;448292.0;30 jours net;1;2019-01-01
+5573;CRM-FR-00573;Davigel 9;Grossiste;Off-Trade;Marc Bernard;France;Marseille;118711.0;30 jours net;1;2019-01-01
+5574;CRM-FR-00574;Brasserie du Palais 8;CHR;On-Trade;Isabelle Moreau;France;Lille;112904.0;30 jours net;1;2019-01-01
+5575;CRM-BE-00575;Belgian Beer Dist. 8;Grossiste;Off-Trade;Sophie Martin;Belgique;Gand;284844.0;30 jours net;1;2019-01-01
+5576;CRM-FR-00576;Carrefour 12;GMS;Off-Trade;Thomas Dupont;France;Strasbourg;218173.0;30 jours net;1;2019-01-01
+5577;CRM-FR-00577;Café de la Paix 8;CHR;On-Trade;Julie Lefebvre;France;Nantes;56200.0;30 jours net;1;2019-01-01
+5578;CRM-BE-00578;Albert 6;GMS;Off-Trade;Marc Bernard;Belgique;Gand;414636.0;30 jours net;1;2019-01-01
+5579;CRM-PA-00579;Jumbo Distributie 7;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;La Haye;317082.0;30 jours net;1;2019-01-01
+5580;CRM-PA-00580;Coop NL 5;GMS;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;239576.0;30 jours net;1;2019-01-01
+5581;CRM-ES-00581;Mercadona 8;GMS;Off-Trade;Thomas Dupont;Espagne;Valencia;474082.0;30 jours net;1;2019-01-01
+5582;CRM-PA-00582;Vomar 5;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Rotterdam;178163.0;30 jours net;1;2019-01-01
+5583;CRM-PA-00583;Café Americain 6;CHR;On-Trade;Marc Bernard;Pays-Bas;Eindhoven;468123.0;30 jours net;1;2019-01-01
+5584;CRM-FR-00584;Alliance Boissons Intl 7;Export;Off-Trade;Isabelle Moreau;France;Bordeaux;296145.0;30 jours net;1;2019-01-01
+5585;CRM-FR-00585;E.Leclerc 12;GMS;Off-Trade;Sophie Martin;France;Bordeaux;494441.0;30 jours net;1;2019-01-01
+5586;CRM-BE-00586;Cora 6;GMS;Off-Trade;Thomas Dupont;Belgique;Bruxelles;195756.0;30 jours net;1;2019-01-01
+5587;CRM-AL-00587;Edeka Suddt. 3;Grossiste;Off-Trade;Julie Lefebvre;Allemagne;Stuttgart;263695.0;30 jours net;1;2019-01-01
+5588;CRM-FR-00588;Auchan 12;GMS;Off-Trade;Marc Bernard;France;Strasbourg;169614.0;30 jours net;1;2019-01-01
+5589;CRM-FR-00589;Metro C&C 9;Grossiste;Off-Trade;Isabelle Moreau;France;Rennes;240645.0;30 jours net;1;2019-01-01
+5590;CRM-PA-00590;Jumbo Foodmarkt 6;HM;Off-Trade;Sophie Martin;Pays-Bas;Tilburg;166476.0;30 jours net;1;2019-01-01
+5591;CRM-IT-00591;Metro Italia 4;Grossiste;Off-Trade;Thomas Dupont;Italie;Florence;251714.0;30 jours net;1;2019-01-01
+5592;CRM-IT-00592;Carrefour Italia 6;GMS;Off-Trade;Julie Lefebvre;Italie;Bologne;288825.0;30 jours net;1;2019-01-01
+5593;CRM-FR-00593;French Beverages Export 8;Export;Off-Trade;Marc Bernard;France;Bordeaux;185630.0;30 jours net;1;2019-01-01
+5594;CRM-BE-00594;Colruyt 7;GMS;Off-Trade;Isabelle Moreau;Belgique;Liège;356016.0;30 jours net;1;2019-01-01
+5595;CRM-ES-00595;Carrefour España 8;GMS;Off-Trade;Sophie Martin;Espagne;Barcelone;168564.0;30 jours net;1;2019-01-01
+5596;CRM-FR-00596;France Boissons 10;Grossiste;Off-Trade;Thomas Dupont;France;Toulouse;259929.0;30 jours net;1;2019-01-01
+5597;CRM-IT-00597;D-Drink Italia 4;Grossiste;Off-Trade;Julie Lefebvre;Italie;Gênes;307378.0;30 jours net;1;2019-01-01
+5598;CRM-IT-00598;Conad 6;GMS;Off-Trade;Marc Bernard;Italie;Turin;67541.0;30 jours net;1;2019-01-01
+5599;CRM-FR-00599;Pomona 10;Grossiste;Off-Trade;Isabelle Moreau;France;Toulouse;157310.0;30 jours net;1;2019-01-01
+5600;CRM-FR-00600;Le Grand Café 8;CHR;On-Trade;Sophie Martin;France;Toulouse;471608.0;30 jours net;1;2019-01-01
+5601;CRM-ES-00601;La Caña Perfecta 5;CHR;On-Trade;Thomas Dupont;Espagne;Malaga;371114.0;30 jours net;1;2019-01-01
+5602;CRM-FR-00602;Alliance Boissons Intl 8;Export;Off-Trade;Julie Lefebvre;France;Lille;283625.0;30 jours net;1;2019-01-01
+5603;CRM-FR-00603;Transgourmet 10;Grossiste;Off-Trade;Marc Bernard;France;Marseille;325899.0;30 jours net;1;2019-01-01
+5604;CRM-IT-00604;Pam Panorama 6;GMS;Off-Trade;Isabelle Moreau;Italie;Palèrme;67802.0;30 jours net;1;2019-01-01
+5605;CRM-FR-00605;Intermarché 12;GMS;Off-Trade;Sophie Martin;France;Lyon;173258.0;30 jours net;1;2019-01-01
+5606;CRM-FR-00606;Casino 12;GMS;Off-Trade;Thomas Dupont;France;Toulouse;220379.0;30 jours net;1;2019-01-01
+5607;CRM-FR-00607;Davigel 10;Grossiste;Off-Trade;Julie Lefebvre;France;Lyon;197566.0;30 jours net;1;2019-01-01
+5608;CRM-FR-00608;Monoprix 12;GMS;Off-Trade;Marc Bernard;France;Lyon;390492.0;30 jours net;1;2019-01-01
+5609;CRM-IT-00609;Italian Beverages Group 6;Export;Off-Trade;Isabelle Moreau;Italie;Rome;276899.0;30 jours net;1;2019-01-01
+5610;CRM-FR-00610;Metro C&C 10;Grossiste;Off-Trade;Sophie Martin;France;Paris;394141.0;30 jours net;1;2019-01-01
+5611;CRM-IT-00611;Osteria Italiana 3;CHR;On-Trade;Thomas Dupont;Italie;Bologne;245457.0;30 jours net;1;2019-01-01
+5612;CRM-ES-00612;Tapas & Cañas 5;CHR;On-Trade;Julie Lefebvre;Espagne;Malaga;468159.0;30 jours net;1;2019-01-01
+5613;CRM-AL-00613;Rewe 3;GMS;Off-Trade;Marc Bernard;Allemagne;Hambourg;396541.0;30 jours net;1;2019-01-01
+5614;CRM-ES-00614;El Corte Inglés 8;GMS;Off-Trade;Isabelle Moreau;Espagne;Madrid;396584.0;30 jours net;1;2019-01-01
+5615;CRM-PA-00615;Brouwerij 't IJ 6;CHR;On-Trade;Sophie Martin;Pays-Bas;Amsterdam;435587.0;30 jours net;1;2019-01-01
+5616;CRM-FR-00616;Carrefour 13;GMS;Off-Trade;Thomas Dupont;France;Rennes;69106.0;30 jours net;1;2019-01-01
+5617;CRM-FR-00617;France Boissons 11;Grossiste;Off-Trade;Julie Lefebvre;France;Bordeaux;226731.0;30 jours net;1;2019-01-01
+5618;CRM-IT-00618;Esselunga Logistica 5;Grossiste;Off-Trade;Marc Bernard;Italie;Rome;452184.0;30 jours net;1;2019-01-01
+5619;CRM-FR-00619;Pomona 11;Grossiste;Off-Trade;Isabelle Moreau;France;Lyon;276130.0;30 jours net;1;2019-01-01
+5620;CRM-FR-00620;Transgourmet 11;Grossiste;Off-Trade;Sophie Martin;France;Bordeaux;118311.0;30 jours net;1;2019-01-01
+5621;CRM-PA-00621;Heineken NL Direct 8;Grossiste;Off-Trade;Thomas Dupont;Pays-Bas;Utrecht;236034.0;30 jours net;1;2019-01-01
+5622;CRM-FR-00622;Brasserie Flo 8;CHR;On-Trade;Julie Lefebvre;France;Strasbourg;403125.0;30 jours net;1;2019-01-01
+5623;CRM-ES-00623;Spain Beverages Export 9;Export;Off-Trade;Marc Bernard;Espagne;Bilbao;113947.0;30 jours net;1;2019-01-01
+5624;CRM-FR-00624;Davigel 11;Grossiste;Off-Trade;Isabelle Moreau;France;Lyon;312873.0;30 jours net;1;2019-01-01
+5625;CRM-IT-00625;Coop Italia 7;GMS;Off-Trade;Sophie Martin;Italie;Bologne;101834.0;30 jours net;1;2019-01-01
+5626;CRM-ES-00626;Iberia Bebidas Dist. 7;Grossiste;Off-Trade;Thomas Dupont;Espagne;Barcelone;319035.0;30 jours net;1;2019-01-01
+5627;CRM-FR-00627;Bistro de la Gare 8;CHR;On-Trade;Julie Lefebvre;France;Paris;280509.0;30 jours net;1;2019-01-01
+5628;CRM-ES-00628;Dia 8;GMS;Off-Trade;Marc Bernard;Espagne;Valencia;471673.0;30 jours net;1;2019-01-01
+5629;CRM-FR-00629;Leclerc Drive 7;HM;Off-Trade;Isabelle Moreau;France;Marseille;195470.0;30 jours net;1;2019-01-01
+5630;CRM-ES-00630;Metro ES 7;Grossiste;Off-Trade;Sophie Martin;Espagne;Séville;120331.0;30 jours net;1;2019-01-01
+5631;CRM-AL-00631;Edeka 3;GMS;Off-Trade;Thomas Dupont;Allemagne;Cologne;254908.0;30 jours net;1;2019-01-01
+5632;CRM-BE-00632;Carrefour Hyper BE 7;HM;Off-Trade;Julie Lefebvre;Belgique;Bruges;89492.0;30 jours net;1;2019-01-01
+5633;CRM-IT-00633;Esselunga 7;GMS;Off-Trade;Marc Bernard;Italie;Florence;476372.0;30 jours net;1;2019-01-01
+5634;CRM-BE-00634;Delhaize 7;GMS;Off-Trade;Isabelle Moreau;Belgique;Charleroi;237273.0;30 jours net;1;2019-01-01
+5635;CRM-IT-00635;Carrefour Italia 7;GMS;Off-Trade;Sophie Martin;Italie;Turin;163988.0;30 jours net;1;2019-01-01
+5636;CRM-FR-00636;Café des Arts 8;CHR;On-Trade;Thomas Dupont;France;Nantes;344179.0;30 jours net;1;2019-01-01
+5637;CRM-ES-00637;Eroski 8;GMS;Off-Trade;Julie Lefebvre;Espagne;Madrid;92310.0;30 jours net;1;2019-01-01
+5638;CRM-ES-00638;Carrefour Hiper ES 3;HM;Off-Trade;Marc Bernard;Espagne;Valencia;111412.0;30 jours net;1;2019-01-01
+5639;CRM-BE-00639;Carrefour Belgique 7;GMS;Off-Trade;Isabelle Moreau;Belgique;Namur;291728.0;30 jours net;1;2019-01-01
+5640;CRM-FR-00640;E.Leclerc 13;GMS;Off-Trade;Sophie Martin;France;Lille;164547.0;30 jours net;1;2019-01-01
+5641;CRM-FR-00641;Metro C&C 11;Grossiste;Off-Trade;Thomas Dupont;France;Bordeaux;167853.0;30 jours net;1;2019-01-01
+5642;CRM-BE-00642;Café Greenwich 4;CHR;On-Trade;Julie Lefebvre;Belgique;Anvers;290258.0;30 jours net;1;2019-01-01
+5643;CRM-BE-00643;Café Belge 5;CHR;On-Trade;Marc Bernard;Belgique;Gand;314384.0;30 jours net;1;2019-01-01
+5644;CRM-PA-00644;Netherlands Beverages Export 5;Export;Off-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;407153.0;30 jours net;1;2019-01-01
+5645;CRM-BE-00645;Albert 7;GMS;Off-Trade;Sophie Martin;Belgique;Namur;364243.0;30 jours net;1;2019-01-01
+5646;CRM-BE-00646;Belgian Beverages Intl 8;Export;Off-Trade;Thomas Dupont;Belgique;Bruxelles;302904.0;30 jours net;1;2019-01-01
+5647;CRM-ES-00647;Lidl ES 8;GMS;Off-Trade;Julie Lefebvre;Espagne;Madrid;278455.0;30 jours net;1;2019-01-01
+5648;CRM-IT-00648;Birreria Roma 3;CHR;On-Trade;Marc Bernard;Italie;Palèrme;325598.0;30 jours net;1;2019-01-01
+5649;CRM-ES-00649;El Patio 5;CHR;On-Trade;Isabelle Moreau;Espagne;Saragosse;441074.0;30 jours net;1;2019-01-01
+5650;CRM-PA-00650;Albert Heijn 6;GMS;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;437156.0;30 jours net;1;2019-01-01
+5651;CRM-BE-00651;À la Mort Subite 5;CHR;On-Trade;Thomas Dupont;Belgique;Anvers;134647.0;30 jours net;1;2019-01-01
+5652;CRM-ES-00652;Mercadona 9;GMS;Off-Trade;Julie Lefebvre;Espagne;Valencia;92112.0;30 jours net;1;2019-01-01
+5653;CRM-ES-00653;Alcampo 4;HM;Off-Trade;Marc Bernard;Espagne;Barcelone;139908.0;30 jours net;1;2019-01-01
+5654;CRM-AL-00654;Aldi Sud 3;GMS;Off-Trade;Isabelle Moreau;Allemagne;Berlin;324735.0;30 jours net;1;2019-01-01
+5655;CRM-FR-00655;Auchan 13;GMS;Off-Trade;Sophie Martin;France;Strasbourg;67786.0;30 jours net;1;2019-01-01
+5656;CRM-FR-00656;Le Commerce 8;CHR;On-Trade;Thomas Dupont;France;Nice;378273.0;30 jours net;1;2019-01-01
+5657;CRM-ES-00657;Carrefour Hiper ES 4;HM;Off-Trade;Julie Lefebvre;Espagne;Madrid;262238.0;30 jours net;1;2019-01-01
+5658;CRM-BE-00658;Delhaize Logistics BE 9;Grossiste;Off-Trade;Marc Bernard;Belgique;Bruxelles;284771.0;30 jours net;1;2019-01-01
+5659;CRM-PA-00659;Albert Heijn Logistics 8;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Rotterdam;454154.0;30 jours net;1;2019-01-01
+5660;CRM-FR-00660;French Beverages Export 9;Export;Off-Trade;Sophie Martin;France;Bordeaux;131318.0;30 jours net;1;2019-01-01
+5661;CRM-FR-00661;France Boissons 12;Grossiste;Off-Trade;Thomas Dupont;France;Bordeaux;128542.0;30 jours net;1;2019-01-01
+5662;CRM-BE-00662;Le Cirio 5;CHR;On-Trade;Julie Lefebvre;Belgique;Charleroi;64667.0;30 jours net;1;2019-01-01
+5663;CRM-BE-00663;Cora 7;GMS;Off-Trade;Marc Bernard;Belgique;Namur;86125.0;30 jours net;1;2019-01-01
+5664;CRM-AL-00664;Lidl Deutschland 3;GMS;Off-Trade;Isabelle Moreau;Allemagne;Hambourg;139153.0;30 jours net;1;2019-01-01
+5665;CRM-BE-00665;Colruyt Distribution 9;Grossiste;Off-Trade;Sophie Martin;Belgique;Anvers;311197.0;30 jours net;1;2019-01-01
+5666;CRM-ES-00666;El Corte Inglés Logística 8;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;242777.0;30 jours net;1;2019-01-01
+5667;CRM-IT-00667;Cantina Milanese 3;CHR;On-Trade;Julie Lefebvre;Italie;Rome;216307.0;30 jours net;1;2019-01-01
+5668;CRM-FR-00668;Pomona 12;Grossiste;Off-Trade;Marc Bernard;France;Toulouse;81112.0;30 jours net;1;2019-01-01
+5669;CRM-FR-00669;Au Bureau 8;CHR;On-Trade;Isabelle Moreau;France;Marseille;375685.0;30 jours net;1;2019-01-01
+5670;CRM-IT-00670;Conad 7;GMS;Off-Trade;Sophie Martin;Italie;Gênes;90018.0;30 jours net;1;2019-01-01
+5671;CRM-FR-00671;Intermarché 13;GMS;Off-Trade;Thomas Dupont;France;Nice;434134.0;30 jours net;1;2019-01-01
+5672;CRM-PA-00672;Jumbo 6;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Eindhoven;407986.0;30 jours net;1;2019-01-01
+5673;CRM-PA-00673;Jumbo Distributie 8;Grossiste;Off-Trade;Marc Bernard;Pays-Bas;La Haye;495091.0;30 jours net;1;2019-01-01
+5674;CRM-ES-00674;Carrefour España 9;GMS;Off-Trade;Isabelle Moreau;Espagne;Bilbao;264942.0;30 jours net;1;2019-01-01
+5675;CRM-ES-00675;Alcampo 5;HM;Off-Trade;Sophie Martin;Espagne;Madrid;358347.0;30 jours net;1;2019-01-01
+5676;CRM-BE-00676;Colruyt 8;GMS;Off-Trade;Thomas Dupont;Belgique;Bruxelles;284649.0;30 jours net;1;2019-01-01
+5677;CRM-FR-00677;Transgourmet 12;Grossiste;Off-Trade;Julie Lefebvre;France;Bordeaux;187466.0;30 jours net;1;2019-01-01
+5678;CRM-BE-00678;Delhaize 8;GMS;Off-Trade;Marc Bernard;Belgique;Bruxelles;442447.0;30 jours net;1;2019-01-01
+5679;CRM-FR-00679;La Taverne 8;CHR;On-Trade;Isabelle Moreau;France;Marseille;362237.0;30 jours net;1;2019-01-01
+5680;CRM-FR-00680;Brasserie du Palais 9;CHR;On-Trade;Sophie Martin;France;Bordeaux;53878.0;30 jours net;1;2019-01-01
+5681;CRM-ES-00681;El Corte Inglés 9;GMS;Off-Trade;Thomas Dupont;Espagne;Barcelone;494234.0;30 jours net;1;2019-01-01
+5682;CRM-ES-00682;Dia 9;GMS;Off-Trade;Julie Lefebvre;Espagne;Madrid;316460.0;30 jours net;1;2019-01-01
+5683;CRM-BE-00683;Brasserie Bruxelloise 5;CHR;On-Trade;Marc Bernard;Belgique;Bruxelles;54921.0;30 jours net;1;2019-01-01
+5684;CRM-AL-00684;Metro Deutschland 3;Grossiste;Off-Trade;Isabelle Moreau;Allemagne;Dortmund;135271.0;30 jours net;1;2019-01-01
+5685;CRM-PA-00685;Plus NL 6;GMS;Off-Trade;Sophie Martin;Pays-Bas;Rotterdam;318400.0;30 jours net;1;2019-01-01
+5686;CRM-ES-00686;Bar Alemana 5;CHR;On-Trade;Thomas Dupont;Espagne;Séville;412598.0;30 jours net;1;2019-01-01
+5687;CRM-PA-00687;Coop NL 6;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;Tilburg;183835.0;30 jours net;1;2019-01-01
+5688;CRM-IT-00688;Pam Panorama 7;GMS;Off-Trade;Marc Bernard;Italie;Palèrme;488566.0;30 jours net;1;2019-01-01
+5689;CRM-PA-00689;Heineken NL Direct 9;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Eindhoven;269202.0;30 jours net;1;2019-01-01
+5690;CRM-FR-00690;Casino 13;GMS;Off-Trade;Sophie Martin;France;Rennes;80318.0;30 jours net;1;2019-01-01
+5691;CRM-FR-00691;Carrefour Hyper 8;HM;Off-Trade;Thomas Dupont;France;Lille;139091.0;30 jours net;1;2019-01-01
+5692;CRM-FR-00692;Café de la Paix 9;CHR;On-Trade;Julie Lefebvre;France;Marseille;376565.0;30 jours net;1;2019-01-01
+5693;CRM-ES-00693;Eroski 9;GMS;Off-Trade;Marc Bernard;Espagne;Bilbao;334233.0;30 jours net;1;2019-01-01
+5694;CRM-ES-00694;Cerveceria La Latina 6;CHR;On-Trade;Isabelle Moreau;Espagne;Bilbao;313779.0;30 jours net;1;2019-01-01
+5695;CRM-ES-00695;Lidl ES 9;GMS;Off-Trade;Sophie Martin;Espagne;Malaga;480637.0;30 jours net;1;2019-01-01
+5696;CRM-ES-00696;Makro España 8;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;390254.0;30 jours net;1;2019-01-01
+5697;CRM-FR-00697;Alliance Boissons Intl 9;Export;Off-Trade;Julie Lefebvre;France;Bordeaux;141082.0;30 jours net;1;2019-01-01
+5698;CRM-BE-00698;Belgian Beer Dist. 9;Grossiste;Off-Trade;Marc Bernard;Belgique;Bruges;72083.0;30 jours net;1;2019-01-01
+5699;CRM-PA-00699;Albert Heijn Logistics 9;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Utrecht;313336.0;30 jours net;1;2019-01-01
+5700;CRM-ES-00700;Bar El Tigre 6;CHR;On-Trade;Sophie Martin;Espagne;Barcelone;405609.0;30 jours net;1;2019-01-01
+5701;CRM-PA-00701;Heineken Experience Bar 6;CHR;On-Trade;Thomas Dupont;Pays-Bas;Utrecht;322788.0;30 jours net;1;2019-01-01
+5702;CRM-FR-00702;Monoprix 13;GMS;Off-Trade;Julie Lefebvre;France;Nice;442844.0;30 jours net;1;2019-01-01
+5703;CRM-FR-00703;Le Grand Café 9;CHR;On-Trade;Marc Bernard;France;Lille;316524.0;30 jours net;1;2019-01-01
+5704;CRM-ES-00704;Mercadona 10;GMS;Off-Trade;Isabelle Moreau;Espagne;Bilbao;317055.0;30 jours net;1;2019-01-01
+5705;CRM-FR-00705;Davigel 12;Grossiste;Off-Trade;Sophie Martin;France;Nice;250813.0;30 jours net;1;2019-01-01
+5706;CRM-ES-00706;Carrefour Hiper ES 5;HM;Off-Trade;Thomas Dupont;Espagne;Valencia;215705.0;30 jours net;1;2019-01-01
+5707;CRM-FR-00707;Carrefour 14;GMS;Off-Trade;Julie Lefebvre;France;Lille;136861.0;30 jours net;1;2019-01-01
+5708;CRM-IT-00708;Metro Italia 5;Grossiste;Off-Trade;Marc Bernard;Italie;Turin;155678.0;30 jours net;1;2019-01-01
+5709;CRM-FR-00709;E.Leclerc 14;GMS;Off-Trade;Isabelle Moreau;France;Lille;417079.0;30 jours net;1;2019-01-01
+5710;CRM-ES-00710;Iberia Bebidas Dist. 8;Grossiste;Off-Trade;Sophie Martin;Espagne;Malaga;99869.0;30 jours net;1;2019-01-01
+5711;CRM-AL-00711;Brauereigasthof;CHR;On-Trade;Thomas Dupont;Allemagne;Stuttgart;230962.0;30 jours net;1;2019-01-01
+5712;CRM-IT-00712;Coop Italia 8;GMS;Off-Trade;Julie Lefebvre;Italie;Florence;284964.0;30 jours net;1;2019-01-01
+5713;CRM-FR-00713;Metro C&C 12;Grossiste;Off-Trade;Marc Bernard;France;Nice;418753.0;30 jours net;1;2019-01-01
+5714;CRM-FR-00714;France Boissons 13;Grossiste;Off-Trade;Isabelle Moreau;France;Nantes;477723.0;30 jours net;1;2019-01-01
+5715;CRM-FR-00715;Brasserie Flo 9;CHR;On-Trade;Sophie Martin;France;Strasbourg;73996.0;30 jours net;1;2019-01-01
+5716;CRM-IT-00716;Iper La grande i 3;HM;Off-Trade;Thomas Dupont;Italie;Milan;339043.0;30 jours net;1;2019-01-01
+5717;CRM-BE-00717;Delhaize Logistics BE 10;Grossiste;Off-Trade;Julie Lefebvre;Belgique;Liège;103752.0;30 jours net;1;2019-01-01
+5718;CRM-FR-00718;Auchan 14;GMS;Off-Trade;Marc Bernard;France;Toulouse;115625.0;30 jours net;1;2019-01-01
+5719;CRM-PA-00719;Vomar 6;GMS;Off-Trade;Isabelle Moreau;Pays-Bas;Tilburg;146809.0;30 jours net;1;2019-01-01
+5720;CRM-PA-00720;Albert Heijn 7;GMS;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;331772.0;30 jours net;1;2019-01-01
+5721;CRM-FR-00721;Auchan Hyper 8;HM;Off-Trade;Thomas Dupont;France;Bordeaux;461045.0;30 jours net;1;2019-01-01
+5722;CRM-ES-00722;Alcampo 6;HM;Off-Trade;Julie Lefebvre;Espagne;Barcelone;329066.0;30 jours net;1;2019-01-01
+5723;CRM-ES-00723;La Caña Perfecta 6;CHR;On-Trade;Marc Bernard;Espagne;Saragosse;57417.0;30 jours net;1;2019-01-01
+5724;CRM-PA-00724;Netherlands Beverages Export 6;Export;Off-Trade;Isabelle Moreau;Pays-Bas;Rotterdam;219777.0;30 jours net;1;2019-01-01
+5725;CRM-PA-00725;Jumbo 7;GMS;Off-Trade;Sophie Martin;Pays-Bas;Eindhoven;278236.0;30 jours net;1;2019-01-01
+5726;CRM-FR-00726;Pomona 13;Grossiste;Off-Trade;Thomas Dupont;France;Nice;287395.0;30 jours net;1;2019-01-01
+5727;CRM-AL-00727;Getranke Hoffmann 3;Grossiste;Off-Trade;Julie Lefebvre;Allemagne;Berlin;127817.0;30 jours net;1;2019-01-01
+5728;CRM-FR-00728;Intermarché 14;GMS;Off-Trade;Marc Bernard;France;Nantes;274676.0;30 jours net;1;2019-01-01
+5729;CRM-AL-00729;Hofbrauhaus Munchen 2;CHR;On-Trade;Isabelle Moreau;Allemagne;Cologne;178349.0;30 jours net;1;2019-01-01
+5730;CRM-FR-00730;Bistro de la Gare 9;CHR;On-Trade;Sophie Martin;France;Lyon;258674.0;30 jours net;1;2019-01-01
+5731;CRM-PA-00731;Plus NL 7;GMS;Off-Trade;Thomas Dupont;Pays-Bas;Rotterdam;355240.0;30 jours net;1;2019-01-01
+5732;CRM-PA-00732;Café de Jaren 6;CHR;On-Trade;Julie Lefebvre;Pays-Bas;Eindhoven;228229.0;30 jours net;1;2019-01-01
+5733;CRM-FR-00733;Casino 14;GMS;Off-Trade;Marc Bernard;France;Nantes;344748.0;30 jours net;1;2019-01-01
+5734;CRM-FR-00734;French Beverages Export 10;Export;Off-Trade;Isabelle Moreau;France;Strasbourg;387954.0;30 jours net;1;2019-01-01
+5735;CRM-PA-00735;Proeflokaal Arendsnest 6;CHR;On-Trade;Sophie Martin;Pays-Bas;Utrecht;328962.0;30 jours net;1;2019-01-01
+5736;CRM-IT-00736;Enoteca Toscana 3;CHR;On-Trade;Thomas Dupont;Italie;Florence;466782.0;30 jours net;1;2019-01-01
+5737;CRM-ES-00737;Carrefour España 10;GMS;Off-Trade;Julie Lefebvre;Espagne;Madrid;84533.0;30 jours net;1;2019-01-01
+5738;CRM-FR-00738;Monoprix 14;GMS;Off-Trade;Marc Bernard;France;Nantes;200462.0;30 jours net;1;2019-01-01
+5739;CRM-BE-00739;Carrefour Belgique 8;GMS;Off-Trade;Isabelle Moreau;Belgique;Liège;231067.0;30 jours net;1;2019-01-01
+5740;CRM-IT-00740;Bar Centrale 4;CHR;On-Trade;Sophie Martin;Italie;Bologne;105985.0;30 jours net;1;2019-01-01
+5741;CRM-IT-00741;Esselunga 8;GMS;Off-Trade;Thomas Dupont;Italie;Gênes;89931.0;30 jours net;1;2019-01-01
+5742;CRM-IT-00742;D-Drink Italia 5;Grossiste;Off-Trade;Julie Lefebvre;Italie;Palèrme;235041.0;30 jours net;1;2019-01-01
+5743;CRM-BE-00743;In 't Spinnekopke 5;CHR;On-Trade;Marc Bernard;Belgique;Namur;389057.0;30 jours net;1;2019-01-01
+5744;CRM-FR-00744;Carrefour 15;GMS;Off-Trade;Isabelle Moreau;France;Lille;154649.0;30 jours net;1;2019-01-01
+5745;CRM-BE-00745;Café Greenwich 5;CHR;On-Trade;Sophie Martin;Belgique;Charleroi;448991.0;30 jours net;1;2019-01-01
+5746;CRM-BE-00746;Café Belge 6;CHR;On-Trade;Thomas Dupont;Belgique;Gand;172012.0;30 jours net;1;2019-01-01
+5747;CRM-FR-00747;Transgourmet 13;Grossiste;Off-Trade;Julie Lefebvre;France;Montpellier;437399.0;30 jours net;1;2019-01-01
+5748;CRM-IT-00748;Osteria Italiana 4;CHR;On-Trade;Marc Bernard;Italie;Naples;481818.0;30 jours net;1;2019-01-01
+5749;CRM-IT-00749;Carrefour Italia 8;GMS;Off-Trade;Isabelle Moreau;Italie;Florence;307046.0;30 jours net;1;2019-01-01
+5750;CRM-PA-00750;Jumbo Distributie 9;Grossiste;Off-Trade;Sophie Martin;Pays-Bas;La Haye;179849.0;30 jours net;1;2019-01-01
+5751;CRM-FR-00751;E.Leclerc 15;GMS;Off-Trade;Thomas Dupont;France;Toulouse;273454.0;30 jours net;1;2019-01-01
+5752;CRM-PA-00752;Albert Heijn XL 7;HM;Off-Trade;Julie Lefebvre;Pays-Bas;Eindhoven;242867.0;30 jours net;1;2019-01-01
+5753;CRM-FR-00753;Davigel 13;Grossiste;Off-Trade;Marc Bernard;France;Lille;420321.0;30 jours net;1;2019-01-01
+5754;CRM-ES-00754;El Corte Inglés 10;GMS;Off-Trade;Isabelle Moreau;Espagne;Malaga;308691.0;30 jours net;1;2019-01-01
+5755;CRM-FR-00755;Leclerc Drive 8;HM;Off-Trade;Sophie Martin;France;Montpellier;446728.0;30 jours net;1;2019-01-01
+5756;CRM-ES-00756;Tapas & Cañas 6;CHR;On-Trade;Thomas Dupont;Espagne;Madrid;430854.0;30 jours net;1;2019-01-01
+5757;CRM-BE-00757;Belgian Beverages Intl 9;Export;Off-Trade;Julie Lefebvre;Belgique;Charleroi;416262.0;30 jours net;1;2019-01-01
+5758;CRM-BE-00758;À la Mort Subite 6;CHR;On-Trade;Marc Bernard;Belgique;Namur;227492.0;30 jours net;1;2019-01-01
+5759;CRM-FR-00759;Metro C&C 13;Grossiste;Off-Trade;Isabelle Moreau;France;Rennes;151599.0;30 jours net;1;2019-01-01
+5760;CRM-BE-00760;Le Cirio 6;CHR;On-Trade;Sophie Martin;Belgique;Namur;160691.0;30 jours net;1;2019-01-01
+5761;CRM-ES-00761;Metro ES 8;Grossiste;Off-Trade;Thomas Dupont;Espagne;Valencia;452824.0;30 jours net;1;2019-01-01
+5762;CRM-PA-00762;Coop NL 7;GMS;Off-Trade;Julie Lefebvre;Pays-Bas;La Haye;326427.0;30 jours net;1;2019-01-01
+5763;CRM-BE-00763;Colruyt Distribution 10;Grossiste;Off-Trade;Marc Bernard;Belgique;Liège;262346.0;30 jours net;1;2019-01-01
+5764;CRM-PA-00764;Heineken NL Direct 10;Grossiste;Off-Trade;Isabelle Moreau;Pays-Bas;Amsterdam;418026.0;30 jours net;1;2019-01-01
+5765;CRM-FR-00765;Café des Arts 9;CHR;On-Trade;Sophie Martin;France;Lille;410260.0;30 jours net;1;2019-01-01
+5766;CRM-FR-00766;Carrefour Hyper 9;HM;Off-Trade;Thomas Dupont;France;Paris;178390.0;30 jours net;1;2019-01-01
+5767;CRM-FR-00767;Le Commerce 9;CHR;On-Trade;Julie Lefebvre;France;Nantes;352132.0;30 jours net;1;2019-01-01
+5768;CRM-PA-00768;Vomar 7;GMS;Off-Trade;Marc Bernard;Pays-Bas;Amsterdam;221588.0;30 jours net;1;2019-01-01
+5769;CRM-AL-00769;Real Markt 2;HM;Off-Trade;Isabelle Moreau;Allemagne;Dortmund;443683.0;30 jours net;1;2019-01-01
+5770;CRM-ES-00770;Dia 10;GMS;Off-Trade;Sophie Martin;Espagne;Séville;226986.0;30 jours net;1;2019-01-01
+5771;CRM-ES-00771;Carrefour Hiper ES 6;HM;Off-Trade;Thomas Dupont;Espagne;Madrid;289733.0;30 jours net;1;2019-01-01
+5772;CRM-ES-00772;El Corte Inglés Logística 9;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Séville;260782.0;30 jours net;1;2019-01-01
+5773;CRM-FR-00773;Auchan Hyper 9;HM;Off-Trade;Marc Bernard;France;Strasbourg;126676.0;30 jours net;1;2019-01-01
+5774;CRM-AL-00774;Augustiner Keller 2;CHR;On-Trade;Isabelle Moreau;Allemagne;Munich;162352.0;30 jours net;1;2019-01-01
+5775;CRM-IT-00775;Conad 8;GMS;Off-Trade;Sophie Martin;Italie;Rome;151879.0;30 jours net;1;2019-01-01
+5776;CRM-AL-00776;REWE Logistik 4;Grossiste;Off-Trade;Thomas Dupont;Allemagne;Hambourg;300419.0;30 jours net;1;2019-01-01
+5777;CRM-ES-00777;Makro España 9;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Madrid;209877.0;30 jours net;1;2019-01-01
+5778;CRM-FR-00778;France Boissons 14;Grossiste;Off-Trade;Marc Bernard;France;Lyon;403119.0;30 jours net;1;2019-01-01
+5779;CRM-BE-00779;Albert 8;GMS;Off-Trade;Isabelle Moreau;Belgique;Bruges;451807.0;30 jours net;1;2019-01-01
+5780;CRM-FR-00780;Auchan 15;GMS;Off-Trade;Sophie Martin;France;Lyon;200342.0;30 jours net;1;2019-01-01
+5781;CRM-BE-00781;Cora 8;GMS;Off-Trade;Thomas Dupont;Belgique;Liège;131685.0;30 jours net;1;2019-01-01
+5782;CRM-ES-00782;Iberia Bebidas Dist. 9;Grossiste;Off-Trade;Julie Lefebvre;Espagne;Madrid;91899.0;30 jours net;1;2019-01-01
+5783;CRM-FR-00783;Au Bureau 9;CHR;On-Trade;Marc Bernard;France;Nantes;394165.0;30 jours net;1;2019-01-01
+5784;CRM-ES-00784;Metro ES 9;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Barcelone;133998.0;30 jours net;1;2019-01-01
+5785;CRM-FR-00785;Pomona 14;Grossiste;Off-Trade;Sophie Martin;France;Lyon;151384.0;30 jours net;1;2019-01-01
+5786;CRM-ES-00786;El Patio 6;CHR;On-Trade;Thomas Dupont;Espagne;Madrid;446935.0;30 jours net;1;2019-01-01
+5787;CRM-IT-00787;Birreria Roma 4;CHR;On-Trade;Julie Lefebvre;Italie;Milan;364293.0;30 jours net;1;2019-01-01
+5788;CRM-PA-00788;Café Americain 7;CHR;On-Trade;Marc Bernard;Pays-Bas;La Haye;463599.0;30 jours net;1;2019-01-01
+5789;CRM-FR-00789;Intermarché 15;GMS;Off-Trade;Isabelle Moreau;France;Strasbourg;82605.0;30 jours net;1;2019-01-01
+5790;CRM-BE-00790;Cora Hyper 8;HM;Off-Trade;Sophie Martin;Belgique;Bruxelles;428504.0;30 jours net;1;2019-01-01
+5791;CRM-FR-00791;Alliance Boissons Intl 10;Export;Off-Trade;Thomas Dupont;France;Strasbourg;409781.0;30 jours net;1;2019-01-01
+5792;CRM-FR-00792;Leclerc Drive 9;HM;Off-Trade;Julie Lefebvre;France;Lyon;209626.0;30 jours net;1;2019-01-01
+5793;CRM-PA-00793;Brouwerij 't IJ 7;CHR;On-Trade;Marc Bernard;Pays-Bas;Eindhoven;166884.0;30 jours net;1;2019-01-01
+5794;CRM-FR-00794;Casino 15;GMS;Off-Trade;Isabelle Moreau;France;Montpellier;337006.0;30 jours net;1;2019-01-01
+5795;CRM-FR-00795;Transgourmet 14;Grossiste;Off-Trade;Sophie Martin;France;Marseille;361348.0;30 jours net;1;2019-01-01
+5796;CRM-PA-00796;Heineken Experience Bar 7;CHR;On-Trade;Thomas Dupont;Pays-Bas;Utrecht;223436.0;30 jours net;1;2019-01-01
+5797;CRM-FR-00797;La Taverne 9;CHR;On-Trade;Julie Lefebvre;France;Rennes;382924.0;30 jours net;1;2019-01-01
+5798;CRM-ES-00798;Spain Beverages Export 10;Export;Off-Trade;Marc Bernard;Espagne;Madrid;332045.0;30 jours net;1;2019-01-01
+5799;CRM-ES-00799;El Corte Inglés Logística 10;Grossiste;Off-Trade;Isabelle Moreau;Espagne;Saragosse;396678.0;30 jours net;1;2019-01-01
